@@ -734,5 +734,23 @@
   "website": "https://fabox-os.github.io/Picasso-Suite/",
   "icon": "fa-solid fa-film",
   "tags": ["vídeo", "edição", "rust", "ffmpeg", "davinci resolve", "h264", "h265", "opensource"]
+},
+{
+  "name": "BIMROCKET",
+  "category": "BIM",
+  "description": "Plataforma open-source para gestão de projetos BIM, visualização, edição e análise de modelos IFC, com suporte para BCF e bases de dados.",
+  "url": "https://github.com/bimrocket/bimrocket",
+  "website": "https://bimrocket.org/en/",
+  "icon": "fa-solid fa-building-circle-check",
+  "tags": ["bim", "ifc", "bcf", "openbim", "gestão de projetos", "visualização", "colaboração", "opensource"]
+},
+{
+  "name": "liteAECO",
+  "category": "AEC",
+  "description": "Conjunto de ferramentas gratuitas para arquitetura, engenharia, construção e operações (AECO), executadas localmente no navegador sem registo ou dependência da cloud.",
+  "url": "https://github.com/ltorrecilla/liteaeco",
+  "website": "https://liteaeco.com/",
+  "icon": "fa-solid fa-screwdriver-wrench",
+  "tags": ["aec", "arquitetura", "engenharia", "construção", "browser", "offline", "ifc", "opensource"]
 }
 ]
