@@ -752,5 +752,14 @@
   "website": "https://liteaeco.com/",
   "icon": "fa-solid fa-screwdriver-wrench",
   "tags": ["aec", "arquitetura", "engenharia", "construção", "browser", "offline", "ifc", "opensource"]
+},
+{
+  "name": "PlanTo3D",
+  "category": "ArchViz",
+  "description": "Conversor open-source de plantas 2D para modelos 3D interativos, permitindo gerar e visualizar espaços arquitetónicos diretamente no navegador.",
+  "url": "https://github.com/argaurshar/planto3d",
+  "website": "https://argaurshar.github.io/planto3d/",
+  "icon": "fa-solid fa-house-chimney-window",
+  "tags": ["floorplan", "3d", "arquitetura", "planta", "threejs", "web", "visualização", "opensource"]
 }
 ]
