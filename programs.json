@@ -337,7 +337,7 @@
 },
 {
   "name": "Macad|3D",
-  "category": "CAD",
+  "category": "CAD 3D",
   "description": "Software open-source de modelação CAD 3D paramétrica baseado em OpenCascade, orientado para engenharia, produto e desenho mecânico.",
   "url": "https://macad3d.net/",
   "website": "https://macad3d.net/",
@@ -480,7 +480,7 @@
 },
 {
   "name": "SindriCAD",
-  "category": "CAD",
+  "category": "CAD 3D",
   "description": "Software CAD 3D open-source desenvolvido para modelação paramétrica, prototipagem e conceção mecânica, baseado em tecnologias livres.",
   "url": "https://github.com/MakerViking/sindricad",
   "icon": "fa-solid fa-cubes",
@@ -495,8 +495,8 @@
 "tags": ["web", "suíte", "produtividade"]
 },
 {
-    "name": "GPSBabel",
-    "category": "GPS",
+"name": "GPSBabel",
+"category": "GPS",
     "description": "Convert, upload, download data from GPS and Map programs",
     "url": "https://github.com/GPSBabel/gpsbabel",
     "website": "https://www.gpsbabel.org",
@@ -541,7 +541,7 @@
 },
 {
   "name": "SolidCraft",
-  "category": "CAD",
+  "category": "CAD 3D",
   "description": "CAD paramétrico 3D open-source desenvolvido em Rust, disponível para desktop e web, com suporte para automação através de MCP.",
   "url": "https://github.com/tangency-labs/solidcraft",
   "website": "https://solidcraft.io/",
@@ -710,7 +710,7 @@
 },
 {
   "name": "Chili3D",
-  "category": "CAD",
+  "category": "CAD 3D",
   "description": "Software CAD 3D open-source baseado no navegador, com modelação paramétrica, modelação direta e assistência por IA integrada.",
   "url": "https://github.com/xiangechen/chili3d",
   "website": "https://chili3d.com/",
@@ -761,5 +761,14 @@
   "website": "https://argaurshar.github.io/planto3d/",
   "icon": "fa-solid fa-house-chimney-window",
   "tags": ["floorplan", "3d", "arquitetura", "planta", "threejs", "web", "visualização", "opensource"]
+},
+{
+  "name": "OpenCalque",
+  "category": "CAD",
+  "description": "Editor arquitetónico 2D open-source com interface inspirada no Figma, CLI local e fluxos de trabalho otimizados para utilizadores e agentes de IA.",
+  "url": "https://github.com/laurent512/opencalque",
+  "website": "https://github.com/laurent512/opencalque",
+  "icon": "fa-solid fa-pencil-ruler",
+  "tags": ["cad", "2d", "arquitetura", "figma", "ia", "browser", "editor", "opensource"]
 }
 ]
