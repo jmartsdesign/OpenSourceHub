@@ -796,5 +796,23 @@
   "website": "https://archlang.uk/",
   "icon": "fa-solid fa-ruler-combined",
   "tags": ["arquitetura", "floorplan", "cad", "dxf", "svg", "pdf", "ai", "plan as code"]
+},
+{
+  "name": "OpenTakeoff",
+  "category": "Gestão de Obras",
+  "description": "Plataforma open-source para medições, estimativas e propostas de construção, com suporte para análise de desenhos e integração com agentes de IA através de MCP.",
+  "url": "https://github.com/kentucky-ai/opentakeoff",
+  "website": "https://kentucky-ai.com/",
+  "icon": "fa-solid fa-ruler-combined",
+  "tags": ["takeoff", "orçamentação", "medições", "construção", "mcp", "ia", "estimativas", "opensource"]
+},
+{
+  "name": "WandameJackson",
+  "category": "Outros Softs",
+  "description": "Editor e visualizador de espaços arquitetónicos em 3D, permitindo criar, configurar e explorar divisões e interiores através de uma interface interativa.",
+  "url": "https://github.com/praneettigga/WandameJackson",
+  "website": "https://github.com/praneettigga/WandameJackson",
+  "icon": "fa-solid fa-couch",
+  "tags": ["arquitetura", "3d", "interiores", "room editor", "floorplan", "visualização", "web", "opensource"]
 }
 ]
