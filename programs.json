@@ -770,5 +770,31 @@
   "website": "https://github.com/laurent512/opencalque",
   "icon": "fa-solid fa-pencil-ruler",
   "tags": ["cad", "2d", "arquitetura", "figma", "ia", "browser", "editor", "opensource"]
+},
+{
+  "name": "Simpler",
+  "category": "Rendering",
+  "description": "Software gratuito de renderização fotorrealista concebido para simplificar a criação de imagens 3D de elevada qualidade através de uma interface intuitiva.",
+  "url": "https://github.com/lucarodolfi1970/Simpler",
+  "website": "https://www.rodluc.com/simpler/en/index.html",
+  "icon": "fa-solid fa-camera",
+  "tags": ["render", "3d", "fotorrealismo", "visualização", "arquitetura", "design", "opensource"]
+},
+{
+  "name": "Baukit",
+  "category": "Outros Softs",
+  "description": "Aplicação web para desenhar habitações, visualizar modelos em 3D e obter estimativas de custos de construção num único fluxo de trabalho.",
+  "website": "https://baukit.app/pt",
+  "icon": "fa-solid fa-house",
+  "tags": ["arquitetura", "3d", "orçamentação", "habitação", "planeamento", "construção", "web"]
+},
+{
+  "name": "ArchLang",
+  "category": "Outros Softs",
+  "description": "Linguagem open-source para criar plantas arquitetónicas através de código. Permite gerar plantas cotadas em SVG, DXF e PDF a partir de descrições textuais e fluxos de IA.",
+  "url": "https://github.com/ChanMeng666/archlang",
+  "website": "https://archlang.uk/",
+  "icon": "fa-solid fa-ruler-combined",
+  "tags": ["arquitetura", "floorplan", "cad", "dxf", "svg", "pdf", "ai", "plan as code"]
 }
 ]
