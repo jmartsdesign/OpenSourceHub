@@ -811,8 +811,16 @@
   "category": "Outros Softs",
   "description": "Editor e visualizador de espaços arquitetónicos em 3D, permitindo criar, configurar e explorar divisões e interiores através de uma interface interativa.",
   "url": "https://github.com/praneettigga/WandameJackson",
-  "website": "https://github.com/praneettigga/WandameJackson",
   "icon": "fa-solid fa-couch",
   "tags": ["arquitetura", "3d", "interiores", "room editor", "floorplan", "visualização", "web", "opensource"]
+},
+{
+  "name": "PDF2Takeoff",
+  "category": "Gestão de Obras",
+  "description": "Ferramenta open-source para medições de construção diretamente no navegador a partir de PDFs, digitalizações e ficheiros DXF, com exportação para Excel e integração MCP.",
+  "url": "https://github.com/ajflow/pdf2takeoff",
+  "website": "https://pdf2takeoff.com/",
+  "icon": "fa-solid fa-ruler-combined",
+  "tags": ["takeoff", "medições", "pdf", "dxf", "orçamentação", "excel", "mcp", "construção"]
 }
 ]
