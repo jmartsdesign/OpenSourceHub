@@ -822,5 +822,14 @@
   "website": "https://pdf2takeoff.com/",
   "icon": "fa-solid fa-ruler-combined",
   "tags": ["takeoff", "medições", "pdf", "dxf", "orçamentação", "excel", "mcp", "construção"]
+},
+{
+  "name": "RedColumn",
+  "category": "Gestão de Obras",
+  "description": "Ferramenta open-source para anotação, revisão e marcação de PDFs no setor AEC, permitindo medições, comentários e fluxos de trabalho colaborativos.",
+  "url": "https://github.com/ColbyGallagher/redcolumn",
+  "website": "https://redcolumn-web.vercel.app/",
+  "icon": "fa-solid fa-file-pdf",
+  "tags": ["aec", "pdf", "markup", "revisão", "anotações", "construção", "engenharia", "opensource"]
 }
 ]
