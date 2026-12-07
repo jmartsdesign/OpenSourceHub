@@ -840,5 +840,14 @@
   "website": "https://rigby2d.com/",
   "icon": "fa-solid fa-person-running",
   "tags": ["animação", "2d", "rigging", "ik", "lip-sync", "godot", "unity", "gamedev"]
+},
+{
+  "name": "OpenConstructionDesign",
+  "category": "BIM",
+  "description": "Editor CAD/BIM open-source que permite a utilizadores e agentes de IA trabalhar sobre o mesmo modelo, com suporte para desktop, navegador, CLI, MCP, IFC e integração ERP.",
+  "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign",
+  "website": "https://openconstructiondesign.com/",
+  "icon": "fa-solid fa-building-circle-arrow-right",
+  "tags": ["cad", "bim", "ifc", "mcp", "ia", "erp", "aec", "opensource"]
 }
 ]
