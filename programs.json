@@ -831,5 +831,14 @@
   "website": "https://redcolumn-web.vercel.app/",
   "icon": "fa-solid fa-file-pdf",
   "tags": ["aec", "pdf", "markup", "revisão", "anotações", "construção", "engenharia", "opensource"]
+},
+{
+  "name": "Rigby2D",
+  "category": "Animação",
+  "description": "Editor open-source de animação esquelética 2D para jogos e cinema, com AutoRig para PSDs em camadas, IK, física, lip-sync por áudio e exportação para múltiplos motores.",
+  "url": "https://github.com/jaisurya-dev-art/rigby2d",
+  "website": "https://rigby2d.com/",
+  "icon": "fa-solid fa-person-running",
+  "tags": ["animação", "2d", "rigging", "ik", "lip-sync", "godot", "unity", "gamedev"]
 }
 ]
