@@ -849,5 +849,14 @@
   "website": "https://openconstructiondesign.com/",
   "icon": "fa-solid fa-building-circle-arrow-right",
   "tags": ["cad", "bim", "ifc", "mcp", "ia", "erp", "aec", "opensource"]
+},
+{
+  "name": "Rodeo",
+  "category": "BIM",
+  "description": "Plataforma open-source de desenho e modelação 3D executada no navegador, com suporte para Vectorworks, DWG, Revit, Archicad, SketchUp, IFC e outros formatos.",
+  "url": "https://github.com/rodeobuild/rodeo",
+  "website": "https://rodeo.build/",
+  "icon": "fa-solid fa-cube",
+  "tags": ["cad", "bim", "3d", "ifc", "dwg", "revit", "vectorworks", "browser"]
 }
 ]
