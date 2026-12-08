@@ -858,5 +858,14 @@
   "website": "https://rodeo.build/",
   "icon": "fa-solid fa-cube",
   "tags": ["cad", "bim", "3d", "ifc", "dwg", "revit", "vectorworks", "browser"]
+},
+{
+  "name": "Layerling",
+  "category": "CAD",
+  "description": "Software CAD 3D simples e open-source para impressão 3D, permitindo criar modelos através de perfis, extrusões e operações geométricas diretamente no navegador.",
+  "url": "https://github.com/henmedia/layerling",
+  "website": "https://layerling.com/",
+  "icon": "fa-solid fa-cubes",
+  "tags": ["cad", "3d", "impressão 3d", "modelação", "browser", "maker", "opensource"]
 }
 ]
