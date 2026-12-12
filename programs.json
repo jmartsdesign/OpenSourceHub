@@ -867,5 +867,15 @@
   "website": "https://layerling.com/",
   "icon": "fa-solid fa-cubes",
   "tags": ["cad", "3d", "impressão 3d", "modelação", "browser", "maker", "opensource"]
+},
+,
+{
+  "name": "SOMA",
+  "category": "CAD 3D",
+  "description": "Aplicação desktop open-source para criar modelos 3D paramétricos com CadQuery, permitindo colaboração com agentes de IA e programação assistida.",
+  "url": "https://github.com/Kai-Jungsthoefel/SOMA",
+  "website": "https://somacad.app/",
+  "icon": "fa-solid fa-cube",
+  "tags": ["cadquery", "cad", "3d", "paramétrico", "ia", "python", "modelação", "opensource"]
 }
 ]
