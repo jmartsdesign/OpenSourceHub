@@ -767,7 +767,7 @@
   "category": "CAD",
   "description": "Editor arquitetónico 2D open-source com interface inspirada no Figma, CLI local e fluxos de trabalho otimizados para utilizadores e agentes de IA.",
   "url": "https://github.com/laurent512/opencalque",
-  "website": "https://github.com/laurent512/opencalque",
+  "website": "https://opencalque.com/",
   "icon": "fa-solid fa-pencil-ruler",
   "tags": ["cad", "2d", "arquitetura", "figma", "ia", "browser", "editor", "opensource"]
 },
