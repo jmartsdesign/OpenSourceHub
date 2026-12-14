@@ -876,5 +876,14 @@
   "website": "https://somacad.app/",
   "icon": "fa-solid fa-cube",
   "tags": ["cadquery", "cad", "3d", "paramétrico", "ia", "python", "modelação", "opensource"]
+},
+{
+  "name": "ProcThreeTree",
+  "category": "3D",
+  "description": "Ferramenta open-source baseada em Three.js para geração procedural de árvores e vegetação 3D, com parâmetros ajustáveis e visualização em tempo real.",
+  "url": "https://github.com/SamG-Coder/ProcThreeTree",
+  "website": "https://samg-coder.github.io/ProcThreeTree/",
+  "icon": "fa-solid fa-tree",
+  "tags": ["3d", "árvores", "vegetação", "procedural", "threejs", "webgl", "paisagismo", "opensource"]
 }
 ]
