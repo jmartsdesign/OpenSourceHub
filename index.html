@@ -86,17 +86,30 @@
             </button>
         </div>
 
-        <!-- Ordenação -->
+        <!-- Ordenação e Filtros Avançados -->
         <div class="flex flex-wrap items-center justify-center gap-2 mt-4">
             <label for="sortSelect" class="text-xs font-medium text-slate-500 dark:text-slate-400">Ordenar por:</label>
             <select id="sortSelect" class="px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500 dark:bg-slate-900 dark:border-slate-800 dark:text-slate-300 transition">
                 <option value="alpha" selected>Ordem Alfabética</option>
                 <option value="votes">Votação (mais votados)</option>
             </select>
+            <label for="licenseFilter" class="text-xs font-medium text-slate-500 dark:text-slate-400 ml-2">Licença:</label>
+            <select id="licenseFilter" class="px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500 dark:bg-slate-900 dark:border-slate-800 dark:text-slate-300 transition">
+                <option value="all" selected>Todas</option>
+            </select>
+            <label for="platformFilter" class="text-xs font-medium text-slate-500 dark:text-slate-400 ml-2">Plataforma:</label>
+            <select id="platformFilter" class="px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500 dark:bg-slate-900 dark:border-slate-800 dark:text-slate-300 transition">
+                <option value="all" selected>Todas</option>
+            </select>
+            <label for="alternativesFilter" class="text-xs font-medium text-slate-500 dark:text-slate-400 ml-2">Alternativa a:</label>
+            <select id="alternativesFilter" class="px-3 py-2 rounded-xl text-xs font-semibold bg-white border border-slate-200 text-slate-700 focus:outline-none focus:ring-2 focus:ring-brand-500 dark:bg-slate-900 dark:border-slate-800 dark:text-slate-300 transition">
+                <option value="all" selected>Todas</option>
+            </select>
         </div>
 
         <!-- Tags Ativas -->
         <div id="activeTags" class="flex flex-wrap justify-center gap-2 mt-4 hidden"></div>
+        <div id="activeFiltersBar" class="flex flex-wrap justify-center gap-2 mt-2 hidden"></div>
     </section>
 
     <!-- Main Content Grid -->
@@ -167,6 +180,9 @@
         let searchQuery = '';
         let currentSort = 'alpha';
         let activeTags = [];
+        let currentLicense = 'all';
+        let currentPlatform = 'all';
+        let currentAlternative = 'all';
 
         const VOTES_KEY = 'opensourceshub-votes';
 
@@ -244,7 +260,109 @@
             document.getElementById('sortSelect').addEventListener('change', (e) => {
                 currentSort = e.target.value;
                 renderPrograms();
+                updateUrlState();
             });
+        }
+
+        function initAdvancedFilters() {
+            const licenses = new Set();
+            const platforms = new Set();
+            const alternatives = new Set();
+            allPrograms.forEach(p => {
+                if (p.license) licenses.add(p.license);
+                if (p.platforms) p.platforms.forEach(pl => platforms.add(pl));
+                if (p.alternatives_to) {
+                    p.alternatives_to.split(',').forEach(a => {
+                        const trimmed = a.trim();
+                        if (trimmed) alternatives.add(trimmed);
+                    });
+                }
+            });
+
+            const licenseSel = document.getElementById('licenseFilter');
+            [...licenses].sort().forEach(l => {
+                const opt = document.createElement('option');
+                opt.value = l;
+                opt.textContent = l;
+                licenseSel.appendChild(opt);
+            });
+
+            const platformSel = document.getElementById('platformFilter');
+            const platformOrder = ['Windows', 'macOS', 'Linux', 'Web', 'Android', 'iOS'];
+            [...platforms].sort((a, b) => {
+                const ia = platformOrder.indexOf(a);
+                const ib = platformOrder.indexOf(b);
+                return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+            }).forEach(p => {
+                const opt = document.createElement('option');
+                opt.value = p;
+                opt.textContent = p;
+                platformSel.appendChild(opt);
+            });
+
+            const altSel = document.getElementById('alternativesFilter');
+            [...alternatives].sort().forEach(a => {
+                const opt = document.createElement('option');
+                opt.value = a;
+                opt.textContent = a;
+                altSel.appendChild(opt);
+            });
+
+            licenseSel.addEventListener('change', (e) => {
+                currentLicense = e.target.value;
+                renderActiveFiltersBar();
+                renderPrograms();
+                updateUrlState();
+            });
+            platformSel.addEventListener('change', (e) => {
+                currentPlatform = e.target.value;
+                renderActiveFiltersBar();
+                renderPrograms();
+                updateUrlState();
+            });
+            altSel.addEventListener('change', (e) => {
+                currentAlternative = e.target.value;
+                renderActiveFiltersBar();
+                renderPrograms();
+                updateUrlState();
+            });
+        }
+
+        function renderActiveFiltersBar() {
+            const bar = document.getElementById('activeFiltersBar');
+            const chips = [];
+            if (currentLicense !== 'all') chips.push({label: 'Licença: ' + currentLicense, clear: () => { currentLicense = 'all'; document.getElementById('licenseFilter').value = 'all'; }});
+            if (currentPlatform !== 'all') chips.push({label: 'Plataforma: ' + currentPlatform, clear: () => { currentPlatform = 'all'; document.getElementById('platformFilter').value = 'all'; }});
+            if (currentAlternative !== 'all') chips.push({label: 'Alternativa a: ' + currentAlternative, clear: () => { currentAlternative = 'all'; document.getElementById('alternativesFilter').value = 'all'; }});
+            if (chips.length === 0) {
+                bar.classList.add('hidden');
+                bar.innerHTML = '';
+                return;
+            }
+            bar.classList.remove('hidden');
+            bar.innerHTML = chips.map((c, i) =>
+                `<button data-idx="${i}" class="filter-chip inline-flex items-center space-x-1 px-3 py-1.5 rounded-xl text-xs font-semibold bg-amber-500/10 text-amber-600 border border-amber-500/30 dark:text-amber-400 dark:border-amber-500/30 transition hover:bg-amber-500/20"><span>${c.label}</span><i class="fa-solid fa-xmark text-[10px]"></i></button>`
+            ).join('');
+            bar.querySelectorAll('.filter-chip').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const idx = parseInt(btn.getAttribute('data-idx'));
+                    chips[idx].clear();
+                    renderActiveFiltersBar();
+                    renderPrograms();
+                });
+            });
+        }
+
+        function platformIcon(p) {
+            const map = {
+                'Windows': 'fa-brands fa-windows',
+                'macOS': 'fa-brands fa-apple',
+                'Linux': 'fa-brands fa-linux',
+                'Web': 'fa-solid fa-globe',
+                'Android': 'fa-brands fa-android',
+                'iOS': 'fa-brands fa-app-store-ios'
+            };
+            return map[p] || 'fa-solid fa-desktop';
         }
 
         function renderActiveTags() {
@@ -287,7 +405,11 @@
                 url: "https://github.com/FreeCAD/FreeCAD",
                 website: "https://www.freecad.org",
                 icon: "fa-solid fa-compass-drafting",
-                tags: ["cad", "paramétrico", "engenharia"]
+                tags: ["cad", "paramétrico", "engenharia"],
+                alternatives_to: "AutoCAD, SolidWorks, Fusion 360",
+                license: "LGPL-2.0",
+                language: "C++/Python",
+                platforms: ["Windows", "macOS", "Linux"]
             },
             {
                 name: "Blender",
@@ -296,7 +418,11 @@
                 url: "https://github.com/blender/blender",
                 website: "https://www.blender.org",
                 icon: "fa-solid fa-cube",
-                tags: ["3d", "animação", "render"]
+                tags: ["3d", "animação", "render"],
+                alternatives_to: "3ds Max, Maya, Cinema 4D",
+                license: "GPL-3.0",
+                language: "C/C++/Python",
+                platforms: ["Windows", "macOS", "Linux"]
             },
             {
                 name: "Krita",
@@ -305,7 +431,11 @@
                 url: "https://github.com/KritaORG/krita",
                 website: "https://krita.org",
                 icon: "fa-solid fa-paint-brush",
-                tags: ["ilustração", "pintura", "raster"]
+                tags: ["ilustração", "pintura", "raster"],
+                alternatives_to: "Adobe Photoshop, Corel Painter",
+                license: "GPL-3.0",
+                language: "C++/Python",
+                platforms: ["Windows", "macOS", "Linux"]
             },
             {
                 name: "Inkscape",
@@ -314,7 +444,11 @@
                 url: "https://gitlab.com/inkscape/inkscape",
                 website: "https://inkscape.org",
                 icon: "fa-solid fa-pen-nib",
-                tags: ["vetor", "design", "svg"]
+                tags: ["vetor", "design", "svg"],
+                alternatives_to: "Adobe Illustrator, CorelDRAW",
+                license: "GPL-3.0",
+                language: "C++/Python",
+                platforms: ["Windows", "macOS", "Linux"]
             },
             {
                 name: "LibreCAD",
@@ -323,7 +457,11 @@
                 url: "https://github.com/LibreCAD/LibreCAD",
                 website: "https://librecad.org",
                 icon: "fa-solid fa-ruler-combined",
-                tags: ["cad", "2d", "desenho técnico"]
+                tags: ["cad", "2d", "desenho técnico"],
+                alternatives_to: "AutoCAD",
+                license: "GPL-2.0",
+                language: "C++",
+                platforms: ["Windows", "macOS", "Linux"]
             },
             {
                 name: "Godot Engine",
@@ -332,7 +470,11 @@
                 url: "https://github.com/godotengine/godot",
                 website: "https://godotengine.org",
                 icon: "fa-solid fa-gamepad",
-                tags: ["jogos", "3d", "motor"]
+                tags: ["jogos", "3d", "motor"],
+                alternatives_to: "Unity, Unreal Engine",
+                license: "MIT",
+                language: "C++/GDScript",
+                platforms: ["Windows", "macOS", "Linux", "Web", "Android", "iOS"]
             }
         ];
 
@@ -365,7 +507,9 @@
                 loadingState.classList.add('hidden');
                 initCategories();
                 initSort();
+                initAdvancedFilters();
                 renderActiveTags();
+                renderActiveFiltersBar();
                 renderPrograms();
             }
         }
@@ -388,6 +532,7 @@
                     currentCategory = e.target.getAttribute('data-category');
                     initCategories();
                     renderPrograms();
+                    updateUrlState();
                 });
             });
         }
@@ -403,11 +548,15 @@
                     (prog.name && prog.name.toLowerCase().includes(query)) ||
                     (prog.description && prog.description.toLowerCase().includes(query)) ||
                     (prog.category && prog.category.toLowerCase().includes(query)) ||
-                    (prog.tags && prog.tags.some(t => t.toLowerCase().includes(query)));
+                    (prog.tags && prog.tags.some(t => t.toLowerCase().includes(query))) ||
+                    (prog.alternatives_to && prog.alternatives_to.toLowerCase().includes(query));
                 const progTags = (prog.tags || []).map(normalizeTag);
                 const matchesTags = activeTags.length === 0 || activeTags.every(t => progTags.includes(t));
+                const matchesLicense = currentLicense === 'all' || prog.license === currentLicense;
+                const matchesPlatform = currentPlatform === 'all' || (prog.platforms && prog.platforms.includes(currentPlatform));
+                const matchesAlternative = currentAlternative === 'all' || (prog.alternatives_to && prog.alternatives_to.split(',').map(a => a.trim()).includes(currentAlternative));
                 
-                return matchesCategory && matchesSearch && matchesTags;
+                return matchesCategory && matchesSearch && matchesTags && matchesLicense && matchesPlatform && matchesAlternative;
             });
 
             const sorted = [...filtered].sort((a, b) => {
@@ -437,6 +586,11 @@
                     const active = activeTags.includes(nt);
                     return `<button data-tag="${t}" class="tag-btn text-[10px] px-2 py-0.5 rounded-md border transition cursor-pointer ${active ? 'bg-brand-600 text-white border-brand-600' : 'bg-slate-200 text-slate-700 border-slate-300 hover:bg-slate-300 dark:bg-slate-800 dark:text-slate-300 dark:border-slate-700 dark:hover:bg-slate-700'}">#${t}</button>`;
                 }).join('') : '';
+                const platformsHtml = prog.platforms ? prog.platforms.map(p =>
+                    `<i class="${platformIcon(p)} text-slate-500 dark:text-slate-400 text-xs" title="${p}"></i>`
+                ).join(' ') : '';
+                const licenseBadge = prog.license ? `<span class="inline-flex items-center space-x-1 px-2 py-0.5 text-[10px] font-semibold bg-blue-500/10 text-blue-500 border border-blue-500/20 rounded" title="Licença ${prog.license}"><i class="fa-solid fa-certificate text-[9px]"></i><span>${prog.license}</span></span>` : '';
+                const altBadge = prog.alternatives_to ? `<span class="inline-flex items-center space-x-1 px-2 py-0.5 text-[10px] font-semibold bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 rounded" title="Alternativa a ${escapeAttr(prog.alternatives_to)}"><i class="fa-solid fa-arrow-right-arrow-left text-[9px]"></i><span>alt. a ${prog.alternatives_to.split(',')[0].trim()}</span></span>` : '';
 
                 html += `
                     <div class="bg-white/80 border border-slate-200 hover:border-slate-300 dark:bg-slate-900/80 dark:border-slate-800 dark:hover:border-slate-700 rounded-2xl p-5 transition flex flex-col justify-between shadow-xl group">
@@ -451,9 +605,12 @@
                                     </div>
                                     <div>
                                         <h3 class="font-bold text-base text-slate-900 dark:text-slate-100">${prog.name}</h3>
-                                        <span class="inline-block px-2 py-0.5 mt-0.5 text-[10px] font-semibold uppercase tracking-wider bg-brand-500/10 text-brand-400 border border-brand-500/20 rounded">
-                                            ${prog.category || 'Geral'}
-                                        </span>
+                                        <div class="flex flex-wrap items-center gap-1 mt-1">
+                                            <span class="inline-block px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider bg-brand-500/10 text-brand-400 border border-brand-500/20 rounded">
+                                                ${prog.category || 'Geral'}
+                                            </span>
+                                            ${licenseBadge}
+                                        </div>
                                     </div>
                                 </div>
                                 <button class="vote-btn shrink-0 flex flex-col items-center px-2.5 py-1.5 rounded-xl border transition ${voted ? 'bg-brand-500/10 border-brand-500/40 text-brand-500 cursor-default' : 'bg-slate-100 border-slate-300 text-slate-600 hover:border-brand-500 hover:text-brand-500 dark:bg-slate-800 dark:border-slate-700 dark:text-slate-300 dark:hover:border-brand-500 dark:hover:text-brand-400'}" data-name="${prog.name}" ${voted ? 'disabled' : ''} title="${voted ? 'Já votou nesta aplicação' : 'Votar nesta aplicação'}">
@@ -461,9 +618,11 @@
                                     <span class="vote-count text-xs font-bold mt-0.5">${votes}</span>
                                 </button>
                             </div>
-                            <p class="text-xs text-slate-600 dark:text-slate-400 line-clamp-3 mb-4 leading-relaxed">
+                            <p class="text-xs text-slate-600 dark:text-slate-400 line-clamp-3 mb-3 leading-relaxed">
                                 ${prog.description}
                             </p>
+                            ${prog.alternatives_to ? `<div class="mb-2">${altBadge}</div>` : ''}
+                            ${platformsHtml ? `<div class="flex items-center space-x-2 mb-2">${platformsHtml}</div>` : ''}
                         </div>
                         <div>
                             <div class="flex flex-wrap gap-1 mb-4">
@@ -502,6 +661,7 @@
         document.getElementById('searchInput').addEventListener('input', (e) => {
             searchQuery = e.target.value;
             renderPrograms();
+            updateUrlState();
         });
 
         const themeToggle = document.getElementById('themeToggle');
@@ -529,7 +689,41 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
 
+        function updateUrlState() {
+            const params = new URLSearchParams();
+            if (currentCategory !== 'all') params.set('cat', currentCategory);
+            if (searchQuery) params.set('q', searchQuery);
+            if (currentSort !== 'alpha') params.set('sort', currentSort);
+            if (currentLicense !== 'all') params.set('lic', currentLicense);
+            if (currentPlatform !== 'all') params.set('plat', currentPlatform);
+            if (currentAlternative !== 'all') params.set('alt', currentAlternative);
+            if (activeTags.length > 0) params.set('tags', activeTags.join(','));
+            const qs = params.toString();
+            history.replaceState(null, '', qs ? '?' + qs : window.location.pathname);
+        }
+
+        function restoreUrlState() {
+            const params = new URLSearchParams(window.location.search);
+            if (params.get('cat')) currentCategory = params.get('cat');
+            if (params.get('q')) { searchQuery = params.get('q'); const si = document.getElementById('searchInput'); if (si) si.value = searchQuery; }
+            if (params.get('sort')) currentSort = params.get('sort');
+            if (params.get('lic')) currentLicense = params.get('lic');
+            if (params.get('plat')) currentPlatform = params.get('plat');
+            if (params.get('alt')) currentAlternative = params.get('alt');
+            if (params.get('tags')) activeTags = params.get('tags').split(',').filter(Boolean);
+        }
+
+        window.addEventListener('popstate', () => {
+            restoreUrlState();
+            initCategories();
+            initAdvancedFilters();
+            renderActiveTags();
+            renderActiveFiltersBar();
+            renderPrograms();
+        });
+
         window.onload = () => {
+            restoreUrlState();
             loadPrograms();
         };
     </script>

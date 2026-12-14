@@ -1,889 +1,1880 @@
 [
-{
-"name": "FreeCAD",
-"category": "CAD/BIM",
-"description": "Modelador paramétrico 3D de código aberto feito primariamente para design de objetos da vida real.",
-"url": "https://github.com/FreeCAD/FreeCAD",
-"website": "https://www.freecad.org",
-"icon": "fa-solid fa-compass-drafting",
-"tags": ["cad", "paramétrico", "engenharia"]
-},
-{
-"name": "Blender",
-"category": "3D",
-"description": "Suíte de criação 3D gratuita e de código aberto. Suporta modelagem, rigging, animação, simulação e renderização.",
-"url": "https://github.com/blender/blender",
-"website": "https://www.blender.org",
-"icon": "fa-solid fa-cube",
-"tags": ["3d", "animação", "render"]
-},
-{
-"name": "Krita",
-"category": "Ilustração Digital",
-"description": "Software de pintura digital e ilustração profissional criado por artistas para artistas.",
-"url": "https://github.com/KritaORG/krita",
-"website": "https://krita.org",
-"icon": "fa-solid fa-paint-brush",
-"tags": ["ilustração", "pintura", "raster"]
-},
-{
-"name": "Inkscape",
-"category": "Design Vetorial",
-"description": "Editor de gráficos vetoriais profissional para Linux, Windows e macOS.",
-"url": "https://gitlab.com/inkscape/inkscape",
-"website": "https://inkscape.org",
-"icon": "fa-solid fa-pen-nib",
-"tags": ["vetor", "design", "svg"]
-},
-{
-"name": "LibreCAD",
-"category": "CAD",
-"description": "Aplicação CAD 2D totalmente gratuita para projetos técnicos e arquitetura leve.",
-"url": "https://github.com/LibreCAD/LibreCAD",
-"website": "https://librecad.org",
-"icon": "fa-solid fa-ruler-combined",
-"tags": ["cad", "2d", "desenho técnico"]
-},
-{
-"name": "Godot Engine",
-"category": "Engine",
-"description": "Motor de jogos 2D e 3D de código aberto com interface integrada rica para criação de assets.",
-"url": "https://github.com/godotengine/godot",
-"website": "https://godotengine.org",
-"icon": "fa-solid fa-gamepad",
-"tags": ["jogos", "3d", "motor"]
-},
-{
-"name": "IngeTrazo",
-"category": "AEC",
-"description": "Desenhe como se fosse à mão. Modelador 3D de código aberto para arquitetura, engenharia e design.",
-"url": "https://github.com/ingelibre/ingetrazo",
-"website": "https://ingetrazo.com/en/",
-"icon": "fa-solid fa-compass-drafting",
-"tags": ["cad", "paramétrico", "engenharia", "3d", "Arquitetura"]
-},
-{
-"name": "hew3D",
-"category": "3D",
-"description": "Modelagem 3D de código aberto, do jeito SketchUp.",
-"url": "https://github.com/hew3d/hew",
-"website": "https://hew3d.com/",
-"icon": "fa-solid fa-cube",
-"tags": ["cad", "engenharia", "3d", "sketchup"]
-},
-{
-"name": "ActionForge",
-"category": "Animação",
-"description": "Ferramenta online para animação de personagens 3D diretamente no navegador, com rigging e poses.",
-"website": "https://actionforge.app/",
-"icon": "fa-solid fa-person-running",
-"tags": ["3d", "animação", "rigging", "personagens"]
-},
-{
-"name": "Mesh2Motion",
-"category": "3D",
-"description": "Plataforma para converter modelos 3D em personagens animados utilizando inteligência artificial.",
-"url": "https://github.com/scottpetrovic/mesh2motion-app/",
-"website": "https://mesh2motion.org/",
-"icon": "fa-solid fa-person-walking",
-"tags": ["3d", "animação", "ai", "motion"]
-},
-{
-"name": "Alpaca3D",
-"category": "UVMaping",
-"description": "Ferramenta gratuita para retopologia automática, UV Unwrapping e texture baking de modelos 3D.",
-"url": "https://alpaca3d.app/",
-"website": "https://alpaca3d.app/",
-"icon": "fa-solid fa-cubes",
-"tags": ["3d", "retopologia", "uv", "texturas"]
-},
-{
-"name": "Open CAD Studio",
-"category": "CAD",
-"description": "Software CAD gratuito compatível com DWG e DXF para desenho técnico 2D.",
-"url": "https://www.opencadstudio.com/",
-"website": "https://www.opencadstudio.com/",
-"icon": "fa-solid fa-compass-drafting",
-"tags": ["cad", "dwg", "dxf", "2d"]
-},
-{
-"name": "MeshLab",
-"category": "3D",
-"description": "Processamento e edição avançada de malhas 3D, incluindo limpeza, reconstrução e conversão de modelos.",
-"url": "https://github.com/cnr-isti-vclab/meshlab",
-"website": "https://www.meshlab.net/",
-"icon": "fa-solid fa-cubes",
-"tags": ["3d", "mesh", "malha", "scan"]
-},
-{
-"name": "Sweet Home 3D",
-"category": "ArchViz",
-"description": "Aplicação gratuita para desenho de interiores, plantas e visualização 3D de habitações.",
-"url": "https://www.sweethome3d.com/pt-br/",
-"website": "https://www.sweethome3d.com/pt-br/",
-"icon": "fa-solid fa-house",
-"tags": ["arquitetura", "interiores", "3d", "casa"]
-},
-{
-"name": "QGIS",
-"category": "SIG",
-"description": "Sistema de Informação Geográfica de código aberto para análise espacial, cartografia e geoprocessamento.",
-"url": "https://qgis.org/",
-"website": "https://qgis.org/",
-"icon": "fa-solid fa-map-location-dot",
-"tags": ["gis", "cartografia", "mapas", "geoespacial"]
-},
-{
-"name": "GIMP",
-"category": "Design",
-"description": "Editor de imagens de código aberto para retoque fotográfico, ilustração e design gráfico.",
-"website": "https://www.gimp.org/",
-"icon": "fa-solid fa-image",
-"tags": ["imagem", "design", "fotografia", "raster"]
-},
-{
-  "name": "IngeCAD",
-  "category": "CAD",
-  "description": "CAD 2D gratuito para Linux com compatibilidade DWG/DXF, desenho clássico por comandos e extensões para topografia e engenharia.",
-  "url": "https://github.com/ingelibre/ingecad",
-  "website": "https://ingecad.org/",
-  "icon": "fa-solid fa-drafting-compass",
-  "tags": ["cad", "dwg", "dxf", "linux", "topografia", "engenharia"]
-},
-{
-  "name": "IngePresupuestos",
-  "category": "Gestão de Obras",
-  "description": "Software livre para elaboração de orçamentos, medições, custos e controlo económico de projetos de construção.",
-  "url": "https://github.com/ingelibre/ingepresupuestos",
-  "website": "https://ingepresupuestos.com/",
-  "icon": "fa-solid fa-file-invoice-dollar",
-  "tags": ["orçamentos", "construção", "medições", "custos", "obra", "gestão", "AEC"]
-},
-{
-  "name": "Open AEC Foundation",
-  "category": "AEC",
-  "description": "Iniciativa open-source dedicada à construção, engenharia e infraestruturas, promovendo soluções abertas para o setor AEC.",
-  "url": "https://github.com/OpenAEC-Foundation",
-  "website": "https://open-aec.com/",
-  "icon": "fa-solid fa-building",
-  "tags": ["bim", "aec", "infraestruturas", "construção", "engenharia", "open-source"]
-},
-{
-  "name": "OpenSpace3D",
-  "category": "VR",
-  "description": "Plataforma open-source para criação de aplicações 3D, realidade virtual e realidade aumentada sem programação complexa.",
-  "website": "https://www.openspace3d.com/en/",
-  "icon": "fa-solid fa-vr-cardboard",
-  "tags": ["3d", "vr", "ar", "realidade virtual", "realidade aumentada", "game engine"]
-},
-{
-  "name": "Hugin",
-  "category": "Fotogrametria & Reconstrução 3D",
-  "description": "Software open-source para criação de panoramas fotográficos através da união automática de múltiplas imagens.",
-  "website": "https://hugin.sourceforge.io/",
-  "icon": "fa-solid fa-panorama",
-  "tags": ["fotografia", "panorama", "stitching", "imagem", "open-source"]
-},
-{
-  "name": "Kerkythea",
-  "category": "Rendering",
-  "description": "Software gratuito de renderização fotorrealista com materiais e iluminação fisicamente precisos para modelos 3D.",
-  "website": "https://kerkythea.net/",
-  "icon": "fa-solid fa-camera",
-  "tags": ["render", "3d", "visualização", "arquitetura", "sketchup", "fotorrealismo"]
-},
-{
-  "name": "OpenShot",
-  "category": "Vídeo",
-  "description": "Editor de vídeo open-source multiplataforma com suporte para animações, transições, legendas e composição de vídeo.",
-  "website": "https://www.openshot.org/",
-  "icon": "fa-solid fa-film",
-  "tags": ["vídeo", "edição", "animação", "multimédia", "youtube", "open-source"]
-},
-{
-  "name": "Silex",
-  "category": "Web Design",
-  "description": "Construtor de websites open-source com editor visual, permitindo criar sites estáticos sem necessidade de programação.",
-  "url": "https://github.com/silexlabs/Silex",
-  "website": "https://www.silex.me/",
-  "icon": "fa-solid fa-globe",
-  "tags": ["website", "webdesign", "html", "cms", "editor visual", "open-source"]
-},
-{
-  "name": "Kdenlive",
-  "category": "Vídeo",
-  "description": "Editor de vídeo open-source com edição multipista, efeitos visuais, transições, animações e suporte para diversos formatos.",
-  "url": "https://kdenlive.org/",
-  "website": "https://kdenlive.org/",
-  "icon": "fa-solid fa-video",
-  "tags": ["vídeo", "edição", "montagem", "multimédia", "youtube", "open-source"]
-},
-{
-  "name": "Joplin",
-  "category": "Produtividade",
-  "description": "Aplicação open-source para notas, gestão de conhecimento e tarefas, com suporte para Markdown e sincronização multiplataforma.",
-  "url": "https://github.com/laurent22/joplin/",
-  "website": "https://joplinapp.org/",
-  "icon": "fa-solid fa-note-sticky",
-  "tags": ["notas", "markdown", "produtividade", "pkm", "tarefas", "organização"]
-},
-{
-  "name": "Super Productivity",
-  "category": "Produtividade",
-  "description": "Gestor de tarefas open-source focado em trabalho profundo, integração com GitHub, Jira e controlo de tempo.",
-  "url": "https://github.com/johannesjo/super-productivity",
-  "website": "https://super-productivity.com/",
-  "icon": "fa-solid fa-list-check",
-  "tags": ["produtividade", "tarefas", "gestão de tempo", "github", "jira", "todo"]
-},
-{
-  "name": "Pascal Editor",
-  "category": "ArchViz",
-  "description": "Editor 3D open-source para criação e visualização de edifícios, com ferramentas práticas para arquitetura e planeamento espacial.",
-  "url": "https://github.com/pascalorg/editor",
-  "website": "https://editor.pascal.app/",
-  "icon": "fa-solid fa-cube",
-  "tags": ["3d", "arquitetura", "edifícios", "modelação", "open-source", "design"]
-},
-{
-  "name": "Floor Plan Designer",
-  "category": "ArchViz",
-  "description": "Aplicação web open-source para desenhar plantas, organizar divisões e visualizar projetos arquitetónicos em 3D diretamente no navegador.",
-  "url": "https://github.com/wy51ai/floorplan-3d/blob/master/README.en.md",
-  "website": "https://wy51ai.github.io/floorplan-3d/",
-  "icon": "fa-solid fa-draw-polygon",
-  "tags": ["planta", "floorplan", "arquitetura", "3d", "interiores", "web"]
-},
-{
-  "name": "Splat2Mesh",
-  "category": "Fotogrametria & Reconstrução 3D",
-  "description": "Ferramenta open-source que converte modelos Gaussian Splatting em malhas 3D editáveis, facilitando a reconstrução e exportação de geometria.",
-  "url": "https://arcana-mfg.com/en/splat2mesh/",
-  "website": "https://arcana-mfg.com/en/splat2mesh/",
-  "icon": "fa-solid fa-cube",
-  "tags": ["3d", "mesh", "gaussian splatting", "fotogrametria", "reconstrução", "opensource"]
-},
-{
-  "name": "Neocities",
-  "category": "Web Design",
-  "description": "Plataforma gratuita para criar, alojar e publicar websites estáticos, promovendo uma web aberta, criativa e independente.",
-  "url": "https://github.com/neocities",
-  "website": "https://neocities.org/",
-  "icon": "fa-solid fa-globe",
-  "tags": ["website", "hosting", "html", "css", "webdesign", "comunidade"]
-},
-{
-  "name": "PixiEditor",
-  "category": "Design Gráfico",
-  "description": "Editor open-source de pixel art e gráficos 2D com suporte para camadas, animação, desenho vetorial e raster.",
-  "url": "https://github.com/PixiEditor/PixiEditor",
-  "website": "https://pixieditor.net/",
-  "icon": "fa-solid fa-palette",
-  "tags": ["pixel art", "2d", "design", "animação", "gráficos", "opensource"]
-},
-{
-  "name": "Scribus",
-  "category": "Design Editorial",
-  "description": "Software open-source de paginação profissional para criação de livros, revistas, brochuras, jornais, cartazes e ficheiros PDF.",
-  "url": "https://www.scribus.net/",
-  "website": "https://www.scribus.net/",
-  "icon": "fa-solid fa-book-open",
-  "tags": ["dtp", "editorial", "paginação", "pdf", "revistas", "livros"]
-},
-{
-  "name": "ONLYOFFICE",
-  "category": "Produtividade",
-  "description": "Suite de escritório open-source para edição de documentos, folhas de cálculo, apresentações, formulários e colaboração online.",
-  "url": "https://github.com/ONLYOFFICE/",
-  "website": "https://www.onlyoffice.com/",
-  "icon": "fa-solid fa-file-word",
-  "tags": ["office", "documentos", "planilhas", "apresentações", "colaboração", "opensource"]
-},
-{
-  "name": "LibreOffice",
-  "category": "Produtividade",
-  "description": "Suite de escritório open-source composta por processador de texto, folha de cálculo, apresentações, desenho vetorial e base de dados.",
-  "url": "https://www.libreoffice.org/",
-  "website": "https://www.libreoffice.org/",
-  "icon": "fa-solid fa-file-lines",
-  "tags": ["office", "documentos", "calc", "writer", "impress", "opensource"]
-},
-{
-  "name": "Bforartists",
-  "category": "3D",
-  "description": "Software open-source de modelação, animação, renderização e criação de conteúdos 3D, baseado no Blender com interface simplificada.",
-  "url": "https://github.com/Bforartists/Bforartists",
-  "website": "https://www.bforartists.de/",
-  "icon": "fa-solid fa-cube",
-  "tags": ["3d", "blender", "modelação", "animação", "renderização", "opensource"]
-},
-{
-  "name": "A-Frame",
-  "category": "WebXR",
-  "description": "Framework open-source baseado em HTML para criar experiências de realidade virtual, aumentada e cenas 3D diretamente no navegador.",
-  "url": "https://github.com/aframevr",
-  "website": "https://aframe.io/",
-  "icon": "fa-solid fa-vr-cardboard",
-  "tags": ["webxr", "vr", "ar", "3d", "three.js", "metaverso"]
-},
-{
-  "name": "Blockbench",
-  "category": "3D",
-  "description": "Editor open-source de modelos 3D low-poly com ferramentas para modelação, texturização, animação e exportação para jogos.",
-  "url": "https://github.com/JannisX11/blockbench",
-  "website": "https://blockbench.net/",
-  "icon": "fa-solid fa-cube",
-  "tags": ["3d", "low-poly", "modelação", "animação", "minecraft", "game dev"]
-},
-{
-  "name": "Macad|3D",
-  "category": "CAD 3D",
-  "description": "Software open-source de modelação CAD 3D paramétrica baseado em OpenCascade, orientado para engenharia, produto e desenho mecânico.",
-  "url": "https://macad3d.net/",
-  "website": "https://macad3d.net/",
-  "icon": "fa-solid fa-cubes",
-  "tags": ["cad", "3d", "paramétrico", "opencascade", "engenharia", "modelação"]
-},
-{
-  "name": "SuperSplat Editor",
-  "category": "Fotogrametria & Reconstrução 3D",
-  "description": "Editor open-source para visualização, otimização, edição e exportação de modelos Gaussian Splatting diretamente no navegador.",
-  "url": "https://github.com/playcanvas/supersplat-viewer",
-  "website": "https://superspl.at/editor",
-  "icon": "fa-solid fa-cloud",
-  "tags": ["gaussian splatting", "3d", "fotogrametria", "point cloud", "web", "opensource"]
-},
-{
-  "name": "Graphite",
-  "category": "Design Vetorial",
-  "description": "Editor vetorial open-source com fluxo de trabalho procedural baseado em nós, combinando design gráfico, ilustração e automação visual.",
-  "url": "https://github.com/GraphiteEditor/Graphite",
-  "website": "https://graphite.art/",
-  "icon": "fa-solid fa-bezier-curve",
-  "tags": ["vetorial", "design", "ilustração", "nós", "procedural", "opensource"]
-},
-{
-  "name": "Friction",
-  "category": "Animação",
-  "description": "Ferramenta open-source de motion graphics e animação vetorial baseada em nós, inspirada em fluxos de trabalho procedurais.",
-  "url": "https://github.com/friction2d/friction",
-  "website": "https://friction.graphics/",
-  "icon": "fa-solid fa-diagram-project",
-  "tags": ["motion graphics", "animação", "vetorial", "nós", "design", "opensource"]
-},
-{
-  "name": "ArtCraft",
-  "category": "Design",
-  "description": "Coleção de ferramentas criativas open-source para geração de imagens, edição visual e fluxos de trabalho artísticos assistidos por IA.",
-  "url": "https://github.com/storytold",
-  "website": "https://getartcraft.com/apps",
-  "icon": "fa-solid fa-wand-magic-sparkles",
-  "tags": ["ia", "arte", "imagem", "criatividade", "design", "opensource"]
-},
-{
-  "name": "MapMap",
-  "category": "Video Mapping",
-  "description": "Software open-source de projection mapping que permite projetar vídeos e animações sobre superfícies, objetos e edifícios.",
-  "url": "https://github.com/mapmapteam/mapmap",
-  "website": "https://mapmapteam.github.io/en/",
-  "icon": "fa-solid fa-video",
-  "tags": ["projection mapping", "video mapping", "projeção", "instalações", "arte digital", "audiovisual"]
-},
-{
-  "name": "Meshroom",
-  "category": "Fotogrametria & Reconstrução 3D",
-  "description": "Software open-source de fotogrametria baseado no AliceVision que converte fotografias em modelos 3D através de uma interface visual por nós.",
-  "url": "https://github.com/alicevision/Meshroom",
-  "website": "https://meshroom.org/",
-  "icon": "fa-solid fa-camera-retro",
-  "tags": ["fotogrametria", "3d", "alicevision", "reconstrução", "scan", "mesh"]
-},
-{
-  "name": "MyPaint",
-  "category": "Ilustração Digital",
-  "description": "Software open-source de pintura digital focado em desenho artístico, com pincéis avançados e suporte para mesas gráficas.",
-  "url": "https://github.com/mypaint/mypaint",
-  "website": "https://www.mypaint.app/en/",
-  "icon": "fa-solid fa-paintbrush",
-  "tags": ["pintura digital", "ilustração", "desenho", "arte", "tablet", "opensource"]
-},
-{
-  "name": "Oma Design",
-  "category": "Design Gráfico",
-  "description": "Suite criativa nativa para Linux com ferramentas integradas para ilustração, design gráfico, edição visual e criação de conteúdos digitais.",
-  "url": "https://github.com/michaelmonetized/omadesign",
-  "website": "https://omadesign.app/",
-  "icon": "fa-solid fa-palette",
-  "tags": ["design", "linux", "ilustração", "gráficos", "criatividade", "suite"]
-},
-{
-  "name": "Repath Studio",
-  "category": "Design Vetorial",
-  "description": "Editor vetorial baseado no navegador para desenho, edição e otimização de ficheiros SVG, com foco em workflows modernos para web.",
-  "url": "https://github.com/repath-studio/repath-studio",
-  "website": "https://repath.studio/",
-  "icon": "fa-solid fa-bezier-curve",
-  "tags": ["svg", "vetorial", "design", "web", "editor", "gráficos"]
-},
-{
-  "name": "Pencil2D",
-  "category": "Animação",
-  "description": "Software open-source para animação 2D tradicional, permitindo criar desenhos quadro a quadro com ferramentas bitmap e vetoriais.",
-  "url": "https://github.com/pencil2d/pencil",
-  "website": "https://www.pencil2d.org/",
-  "icon": "fa-solid fa-pencil",
-  "tags": ["animação", "2d", "cartoon", "frame-by-frame", "desenho", "opensource"]
-},
-{
-  "name": "Glaxnimate",
-  "category": "Animação",
-  "description": "Software open-source para animação vetorial 2D, compatível com Lottie, permitindo criar motion graphics para web e aplicações.",
-  "website": "https://glaxnimate.org/",
-  "icon": "fa-solid fa-film",
-  "tags": ["animação", "2d", "lottie", "motion graphics", "vetorial", "opensource"]
-},
-{
-  "name": "Candlestick",
-  "category": "Design Gráfico",
-  "description": "Aplicação open-source para criação de autocolantes, ícones e elementos gráficos, com ferramentas simples para design visual.",
-  "url": "https://github.com/Candlestickers/Candlestick",
-  "website": "https://candlestickers.app/",
-  "icon": "fa-solid fa-stamp",
-  "tags": ["stickers", "autocolantes", "design", "ícones", "gráficos", "opensource"]
-},
-{
-  "name": "Mitsuba 3",
-  "category": "Rendering",
-  "description": "Renderizador open-source avançado para renderização direta e inversa, utilizado em visualização física, investigação gráfica e simulação de luz.",
-  "url": "https://github.com/mitsuba-renderer/mitsuba3",
-  "website": "https://www.mitsuba-renderer.org/",
-  "icon": "fa-solid fa-lightbulb",
-  "tags": ["render", "3d", "path tracing", "simulação", "iluminação", "research"]
-},
-{
-  "name": "LuxCoreRender",
-  "category": "Rendering",
-  "description": "Renderizador open-source fisicamente baseado que utiliza path tracing e algoritmos avançados para produzir imagens fotorrealistas.",
-  "url": "https://github.com/LuxCoreRender/LuxCore",
-  "website": "https://luxcorerender.org/",
-  "icon": "fa-solid fa-lightbulb",
-  "tags": ["render", "3d", "path tracing", "fotorrealismo", "arquitetura", "opensource"]
-},
-{
-  "name": "Malt",
-  "category": "Rendering",
-  "description": "Motor de renderização open-source não fotorrealista (NPR) integrado com Blender, focado em estilos artísticos, ilustração técnica e produção visual estilizada.",
-  "url": "https://github.com/bnpr/Malt",
-  "website": "https://malt3d.com/",
-  "icon": "fa-solid fa-brush",
-  "tags": ["render", "npr", "blender", "toon", "ilustração", "3d"]
-},
-{
-  "name": "SindriCAD",
-  "category": "CAD 3D",
-  "description": "Software CAD 3D open-source desenvolvido para modelação paramétrica, prototipagem e conceção mecânica, baseado em tecnologias livres.",
-  "url": "https://github.com/MakerViking/sindricad",
-  "icon": "fa-solid fa-cubes",
-  "tags": ["cad", "3d", "paramétrico", "engenharia", "mecânica", "opensource"]
-},
-{
-"name": "OfficeClone®",
-"category": "Produtividade",
-"description": "Suíte Completa de Produtividade Web, CAD, 3D & Design de código aberto.",
-"website": "https://4u.ia.br/app/office/",
-"icon": "fa-solid fa-cube",
-"tags": ["web", "suíte", "produtividade"]
-},
-{
-"name": "GPSBabel",
-"category": "GPS",
+  {
+    "name": "FreeCAD",
+    "category": "CAD/BIM",
+    "description": "Modelador paramétrico 3D de código aberto feito primariamente para design de objetos da vida real.",
+    "url": "https://github.com/FreeCAD/FreeCAD",
+    "website": "https://www.freecad.org",
+    "icon": "fa-solid fa-compass-drafting",
+    "tags": [
+      "cad",
+      "paramétrico",
+      "engenharia"
+    ],
+    "alternatives_to": "AutoCAD, SolidWorks, Fusion 360",
+    "license": "LGPL-2.0",
+    "language": "C++/Python",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Blender",
+    "category": "3D",
+    "description": "Suíte de criação 3D gratuita e de código aberto. Suporta modelagem, rigging, animação, simulação e renderização.",
+    "url": "https://github.com/blender/blender",
+    "website": "https://www.blender.org",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "3d",
+      "animação",
+      "render"
+    ],
+    "alternatives_to": "3ds Max, Maya, Cinema 4D",
+    "license": "GPL-3.0",
+    "language": "C/C++/Python",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Krita",
+    "category": "Ilustração Digital",
+    "description": "Software de pintura digital e ilustração profissional criado por artistas para artistas.",
+    "url": "https://github.com/KritaORG/krita",
+    "website": "https://krita.org",
+    "icon": "fa-solid fa-paint-brush",
+    "tags": [
+      "ilustração",
+      "pintura",
+      "raster"
+    ],
+    "alternatives_to": "Adobe Photoshop, Corel Painter",
+    "license": "GPL-3.0",
+    "language": "C++/Python",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Inkscape",
+    "category": "Design Vetorial",
+    "description": "Editor de gráficos vetoriais profissional para Linux, Windows e macOS.",
+    "url": "https://gitlab.com/inkscape/inkscape",
+    "website": "https://inkscape.org",
+    "icon": "fa-solid fa-pen-nib",
+    "tags": [
+      "vetor",
+      "design",
+      "svg"
+    ],
+    "alternatives_to": "Adobe Illustrator, CorelDRAW",
+    "license": "GPL-3.0",
+    "language": "C++/Python",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "LibreCAD",
+    "category": "CAD",
+    "description": "Aplicação CAD 2D totalmente gratuita para projetos técnicos e arquitetura leve.",
+    "url": "https://github.com/LibreCAD/LibreCAD",
+    "website": "https://librecad.org",
+    "icon": "fa-solid fa-ruler-combined",
+    "tags": [
+      "cad",
+      "2d",
+      "desenho técnico"
+    ],
+    "alternatives_to": "AutoCAD",
+    "license": "GPL-2.0",
+    "language": "C++",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Godot Engine",
+    "category": "Engine",
+    "description": "Motor de jogos 2D e 3D de código aberto com interface integrada rica para criação de assets.",
+    "url": "https://github.com/godotengine/godot",
+    "website": "https://godotengine.org",
+    "icon": "fa-solid fa-gamepad",
+    "tags": [
+      "jogos",
+      "3d",
+      "motor"
+    ],
+    "alternatives_to": "Unity, Unreal Engine",
+    "license": "MIT",
+    "language": "C++/GDScript",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web",
+      "Android",
+      "iOS"
+    ]
+  },
+  {
+    "name": "IngeTrazo",
+    "category": "AEC",
+    "description": "Desenhe como se fosse à mão. Modelador 3D de código aberto para arquitetura, engenharia e design.",
+    "url": "https://github.com/ingelibre/ingetrazo",
+    "website": "https://ingetrazo.com/en/",
+    "icon": "fa-solid fa-compass-drafting",
+    "tags": [
+      "cad",
+      "paramétrico",
+      "engenharia",
+      "3d",
+      "Arquitetura"
+    ]
+  },
+  {
+    "name": "hew3D",
+    "category": "3D",
+    "description": "Modelagem 3D de código aberto, do jeito SketchUp.",
+    "url": "https://github.com/hew3d/hew",
+    "website": "https://hew3d.com/",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "cad",
+      "engenharia",
+      "3d",
+      "sketchup"
+    ]
+  },
+  {
+    "name": "ActionForge",
+    "category": "Animação",
+    "description": "Ferramenta online para animação de personagens 3D diretamente no navegador, com rigging e poses.",
+    "website": "https://actionforge.app/",
+    "icon": "fa-solid fa-person-running",
+    "tags": [
+      "3d",
+      "animação",
+      "rigging",
+      "personagens"
+    ]
+  },
+  {
+    "name": "Mesh2Motion",
+    "category": "3D",
+    "description": "Plataforma para converter modelos 3D em personagens animados utilizando inteligência artificial.",
+    "url": "https://github.com/scottpetrovic/mesh2motion-app/",
+    "website": "https://mesh2motion.org/",
+    "icon": "fa-solid fa-person-walking",
+    "tags": [
+      "3d",
+      "animação",
+      "ai",
+      "motion"
+    ]
+  },
+  {
+    "name": "Alpaca3D",
+    "category": "UVMaping",
+    "description": "Ferramenta gratuita para retopologia automática, UV Unwrapping e texture baking de modelos 3D.",
+    "url": "https://alpaca3d.app/",
+    "website": "https://alpaca3d.app/",
+    "icon": "fa-solid fa-cubes",
+    "tags": [
+      "3d",
+      "retopologia",
+      "uv",
+      "texturas"
+    ]
+  },
+  {
+    "name": "Open CAD Studio",
+    "category": "CAD",
+    "description": "Software CAD gratuito compatível com DWG e DXF para desenho técnico 2D.",
+    "url": "https://www.opencadstudio.com/",
+    "website": "https://www.opencadstudio.com/",
+    "icon": "fa-solid fa-compass-drafting",
+    "tags": [
+      "cad",
+      "dwg",
+      "dxf",
+      "2d"
+    ]
+  },
+  {
+    "name": "MeshLab",
+    "category": "3D",
+    "description": "Processamento e edição avançada de malhas 3D, incluindo limpeza, reconstrução e conversão de modelos.",
+    "url": "https://github.com/cnr-isti-vclab/meshlab",
+    "website": "https://www.meshlab.net/",
+    "icon": "fa-solid fa-cubes",
+    "tags": [
+      "3d",
+      "mesh",
+      "malha",
+      "scan"
+    ],
+    "alternatives_to": "Geomagic, Artec Studio",
+    "license": "GPL-3.0",
+    "language": "C++",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Sweet Home 3D",
+    "category": "ArchViz",
+    "description": "Aplicação gratuita para desenho de interiores, plantas e visualização 3D de habitações.",
+    "url": "https://www.sweethome3d.com/pt-br/",
+    "website": "https://www.sweethome3d.com/pt-br/",
+    "icon": "fa-solid fa-house",
+    "tags": [
+      "arquitetura",
+      "interiores",
+      "3d",
+      "casa"
+    ],
+    "alternatives_to": "SketchUp, Chief Architect",
+    "license": "GPL-2.0",
+    "language": "Java",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web"
+    ]
+  },
+  {
+    "name": "QGIS",
+    "category": "SIG",
+    "description": "Sistema de Informação Geográfica de código aberto para análise espacial, cartografia e geoprocessamento.",
+    "url": "https://qgis.org/",
+    "website": "https://qgis.org/",
+    "icon": "fa-solid fa-map-location-dot",
+    "tags": [
+      "gis",
+      "cartografia",
+      "mapas",
+      "geoespacial"
+    ],
+    "alternatives_to": "ArcGIS, MapInfo",
+    "license": "GPL-2.0",
+    "language": "C++/Python",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "GIMP",
+    "category": "Design",
+    "description": "Editor de imagens de código aberto para retoque fotográfico, ilustração e design gráfico.",
+    "website": "https://www.gimp.org/",
+    "icon": "fa-solid fa-image",
+    "tags": [
+      "imagem",
+      "design",
+      "fotografia",
+      "raster"
+    ],
+    "alternatives_to": "Adobe Photoshop",
+    "license": "GPL-3.0",
+    "language": "C/Python",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "IngeCAD",
+    "category": "CAD",
+    "description": "CAD 2D gratuito para Linux com compatibilidade DWG/DXF, desenho clássico por comandos e extensões para topografia e engenharia.",
+    "url": "https://github.com/ingelibre/ingecad",
+    "website": "https://ingecad.org/",
+    "icon": "fa-solid fa-drafting-compass",
+    "tags": [
+      "cad",
+      "dwg",
+      "dxf",
+      "linux",
+      "topografia",
+      "engenharia"
+    ]
+  },
+  {
+    "name": "IngePresupuestos",
+    "category": "Gestão de Obras",
+    "description": "Software livre para elaboração de orçamentos, medições, custos e controlo económico de projetos de construção.",
+    "url": "https://github.com/ingelibre/ingepresupuestos",
+    "website": "https://ingepresupuestos.com/",
+    "icon": "fa-solid fa-file-invoice-dollar",
+    "tags": [
+      "orçamentos",
+      "construção",
+      "medições",
+      "custos",
+      "obra",
+      "gestão",
+      "AEC"
+    ]
+  },
+  {
+    "name": "Open AEC Foundation",
+    "category": "AEC",
+    "description": "Iniciativa open-source dedicada à construção, engenharia e infraestruturas, promovendo soluções abertas para o setor AEC.",
+    "url": "https://github.com/OpenAEC-Foundation",
+    "website": "https://open-aec.com/",
+    "icon": "fa-solid fa-building",
+    "tags": [
+      "bim",
+      "aec",
+      "infraestruturas",
+      "construção",
+      "engenharia",
+      "open-source"
+    ]
+  },
+  {
+    "name": "OpenSpace3D",
+    "category": "VR",
+    "description": "Plataforma open-source para criação de aplicações 3D, realidade virtual e realidade aumentada sem programação complexa.",
+    "website": "https://www.openspace3d.com/en/",
+    "icon": "fa-solid fa-vr-cardboard",
+    "tags": [
+      "3d",
+      "vr",
+      "ar",
+      "realidade virtual",
+      "realidade aumentada",
+      "game engine"
+    ],
+    "alternatives_to": "Unity, Unreal Engine (no-code)",
+    "license": "GPL-3.0",
+    "language": "C++",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Hugin",
+    "category": "Fotogrametria & Reconstrução 3D",
+    "description": "Software open-source para criação de panoramas fotográficos através da união automática de múltiplas imagens.",
+    "website": "https://hugin.sourceforge.io/",
+    "icon": "fa-solid fa-panorama",
+    "tags": [
+      "fotografia",
+      "panorama",
+      "stitching",
+      "imagem",
+      "open-source"
+    ],
+    "alternatives_to": "Adobe Photoshop Photomerge, PTGui",
+    "license": "GPL-2.0",
+    "language": "C++",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Kerkythea",
+    "category": "Rendering",
+    "description": "Software gratuito de renderização fotorrealista com materiais e iluminação fisicamente precisos para modelos 3D.",
+    "website": "https://kerkythea.net/",
+    "icon": "fa-solid fa-camera",
+    "tags": [
+      "render",
+      "3d",
+      "visualização",
+      "arquitetura",
+      "sketchup",
+      "fotorrealismo"
+    ]
+  },
+  {
+    "name": "OpenShot",
+    "category": "Vídeo",
+    "description": "Editor de vídeo open-source multiplataforma com suporte para animações, transições, legendas e composição de vídeo.",
+    "website": "https://www.openshot.org/",
+    "icon": "fa-solid fa-film",
+    "tags": [
+      "vídeo",
+      "edição",
+      "animação",
+      "multimédia",
+      "youtube",
+      "open-source"
+    ],
+    "alternatives_to": "Adobe Premiere Pro, Final Cut Pro",
+    "license": "GPL-3.0",
+    "language": "Python/C++",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Silex",
+    "category": "Web Design",
+    "description": "Construtor de websites open-source com editor visual, permitindo criar sites estáticos sem necessidade de programação.",
+    "url": "https://github.com/silexlabs/Silex",
+    "website": "https://www.silex.me/",
+    "icon": "fa-solid fa-globe",
+    "tags": [
+      "website",
+      "webdesign",
+      "html",
+      "cms",
+      "editor visual",
+      "open-source"
+    ],
+    "alternatives_to": "Webflow, Wix, WordPress",
+    "license": "GPL-3.0",
+    "language": "JavaScript",
+    "platforms": [
+      "Web"
+    ]
+  },
+  {
+    "name": "Kdenlive",
+    "category": "Vídeo",
+    "description": "Editor de vídeo open-source com edição multipista, efeitos visuais, transições, animações e suporte para diversos formatos.",
+    "url": "https://kdenlive.org/",
+    "website": "https://kdenlive.org/",
+    "icon": "fa-solid fa-video",
+    "tags": [
+      "vídeo",
+      "edição",
+      "montagem",
+      "multimédia",
+      "youtube",
+      "open-source"
+    ],
+    "alternatives_to": "Adobe Premiere Pro, Final Cut Pro, iMovie",
+    "license": "GPL-2.0",
+    "language": "C++/QML",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Joplin",
+    "category": "Produtividade",
+    "description": "Aplicação open-source para notas, gestão de conhecimento e tarefas, com suporte para Markdown e sincronização multiplataforma.",
+    "url": "https://github.com/laurent22/joplin/",
+    "website": "https://joplinapp.org/",
+    "icon": "fa-solid fa-note-sticky",
+    "tags": [
+      "notas",
+      "markdown",
+      "produtividade",
+      "pkm",
+      "tarefas",
+      "organização"
+    ],
+    "alternatives_to": "Notion, Evernote, Obsidian",
+    "license": "MIT",
+    "language": "TypeScript",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "iOS",
+      "Web"
+    ]
+  },
+  {
+    "name": "Super Productivity",
+    "category": "Produtividade",
+    "description": "Gestor de tarefas open-source focado em trabalho profundo, integração com GitHub, Jira e controlo de tempo.",
+    "url": "https://github.com/johannesjo/super-productivity",
+    "website": "https://super-productivity.com/",
+    "icon": "fa-solid fa-list-check",
+    "tags": [
+      "produtividade",
+      "tarefas",
+      "gestão de tempo",
+      "github",
+      "jira",
+      "todo"
+    ],
+    "alternatives_to": "Todoist, TickTick, Microsoft To Do",
+    "license": "MIT",
+    "language": "TypeScript/Angular",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web",
+      "Android"
+    ]
+  },
+  {
+    "name": "Pascal Editor",
+    "category": "ArchViz",
+    "description": "Editor 3D open-source para criação e visualização de edifícios, com ferramentas práticas para arquitetura e planeamento espacial.",
+    "url": "https://github.com/pascalorg/editor",
+    "website": "https://editor.pascal.app/",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "3d",
+      "arquitetura",
+      "edifícios",
+      "modelação",
+      "open-source",
+      "design"
+    ]
+  },
+  {
+    "name": "Floor Plan Designer",
+    "category": "ArchViz",
+    "description": "Aplicação web open-source para desenhar plantas, organizar divisões e visualizar projetos arquitetónicos em 3D diretamente no navegador.",
+    "url": "https://github.com/wy51ai/floorplan-3d/blob/master/README.en.md",
+    "website": "https://wy51ai.github.io/floorplan-3d/",
+    "icon": "fa-solid fa-draw-polygon",
+    "tags": [
+      "planta",
+      "floorplan",
+      "arquitetura",
+      "3d",
+      "interiores",
+      "web"
+    ]
+  },
+  {
+    "name": "Splat2Mesh",
+    "category": "Fotogrametria & Reconstrução 3D",
+    "description": "Ferramenta open-source que converte modelos Gaussian Splatting em malhas 3D editáveis, facilitando a reconstrução e exportação de geometria.",
+    "url": "https://arcana-mfg.com/en/splat2mesh/",
+    "website": "https://arcana-mfg.com/en/splat2mesh/",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "3d",
+      "mesh",
+      "gaussian splatting",
+      "fotogrametria",
+      "reconstrução",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Neocities",
+    "category": "Web Design",
+    "description": "Plataforma gratuita para criar, alojar e publicar websites estáticos, promovendo uma web aberta, criativa e independente.",
+    "url": "https://github.com/neocities",
+    "website": "https://neocities.org/",
+    "icon": "fa-solid fa-globe",
+    "tags": [
+      "website",
+      "hosting",
+      "html",
+      "css",
+      "webdesign",
+      "comunidade"
+    ],
+    "alternatives_to": "WordPress.com, Wix, Squarespace (free tier)",
+    "license": "MIT",
+    "language": "Ruby/JavaScript",
+    "platforms": [
+      "Web"
+    ]
+  },
+  {
+    "name": "PixiEditor",
+    "category": "Design Gráfico",
+    "description": "Editor open-source de pixel art e gráficos 2D com suporte para camadas, animação, desenho vetorial e raster.",
+    "url": "https://github.com/PixiEditor/PixiEditor",
+    "website": "https://pixieditor.net/",
+    "icon": "fa-solid fa-palette",
+    "tags": [
+      "pixel art",
+      "2d",
+      "design",
+      "animação",
+      "gráficos",
+      "opensource"
+    ],
+    "alternatives_to": "Aseprite, Photoshop (pixel art)",
+    "license": "MPL-2.0",
+    "language": "C#",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Scribus",
+    "category": "Design Editorial",
+    "description": "Software open-source de paginação profissional para criação de livros, revistas, brochuras, jornais, cartazes e ficheiros PDF.",
+    "url": "https://www.scribus.net/",
+    "website": "https://www.scribus.net/",
+    "icon": "fa-solid fa-book-open",
+    "tags": [
+      "dtp",
+      "editorial",
+      "paginação",
+      "pdf",
+      "revistas",
+      "livros"
+    ],
+    "alternatives_to": "Adobe InDesign, QuarkXPress",
+    "license": "GPL-2.0",
+    "language": "C++",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "ONLYOFFICE",
+    "category": "Produtividade",
+    "description": "Suite de escritório open-source para edição de documentos, folhas de cálculo, apresentações, formulários e colaboração online.",
+    "url": "https://github.com/ONLYOFFICE/",
+    "website": "https://www.onlyoffice.com/",
+    "icon": "fa-solid fa-file-word",
+    "tags": [
+      "office",
+      "documentos",
+      "planilhas",
+      "apresentações",
+      "colaboração",
+      "opensource"
+    ],
+    "alternatives_to": "Microsoft Office, Google Workspace",
+    "license": "AGPL-3.0",
+    "language": "C++/JavaScript",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web"
+    ]
+  },
+  {
+    "name": "LibreOffice",
+    "category": "Produtividade",
+    "description": "Suite de escritório open-source composta por processador de texto, folha de cálculo, apresentações, desenho vetorial e base de dados.",
+    "url": "https://www.libreoffice.org/",
+    "website": "https://www.libreoffice.org/",
+    "icon": "fa-solid fa-file-lines",
+    "tags": [
+      "office",
+      "documentos",
+      "calc",
+      "writer",
+      "impress",
+      "opensource"
+    ],
+    "alternatives_to": "Microsoft Office",
+    "license": "MPL-2.0",
+    "language": "C++/Java",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Bforartists",
+    "category": "3D",
+    "description": "Software open-source de modelação, animação, renderização e criação de conteúdos 3D, baseado no Blender com interface simplificada.",
+    "url": "https://github.com/Bforartists/Bforartists",
+    "website": "https://www.bforartists.de/",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "3d",
+      "blender",
+      "modelação",
+      "animação",
+      "renderização",
+      "opensource"
+    ],
+    "alternatives_to": "3ds Max, Maya",
+    "license": "GPL-3.0",
+    "language": "C/C++",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "A-Frame",
+    "category": "WebXR",
+    "description": "Framework open-source baseado em HTML para criar experiências de realidade virtual, aumentada e cenas 3D diretamente no navegador.",
+    "url": "https://github.com/aframevr",
+    "website": "https://aframe.io/",
+    "icon": "fa-solid fa-vr-cardboard",
+    "tags": [
+      "webxr",
+      "vr",
+      "ar",
+      "3d",
+      "three.js",
+      "metaverso"
+    ],
+    "alternatives_to": "Unity WebXR, Unreal Engine VR",
+    "license": "MIT",
+    "language": "JavaScript",
+    "platforms": [
+      "Web"
+    ]
+  },
+  {
+    "name": "Blockbench",
+    "category": "3D",
+    "description": "Editor open-source de modelos 3D low-poly com ferramentas para modelação, texturização, animação e exportação para jogos.",
+    "url": "https://github.com/JannisX11/blockbench",
+    "website": "https://blockbench.net/",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "3d",
+      "low-poly",
+      "modelação",
+      "animação",
+      "minecraft",
+      "game dev"
+    ],
+    "alternatives_to": "Minecraft Model Maker, Blockbench alternatives",
+    "license": "GPL-3.0",
+    "language": "JavaScript/Electron",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Web"
+    ]
+  },
+  {
+    "name": "Macad|3D",
+    "category": "CAD 3D",
+    "description": "Software open-source de modelação CAD 3D paramétrica baseado em OpenCascade, orientado para engenharia, produto e desenho mecânico.",
+    "url": "https://macad3d.net/",
+    "website": "https://macad3d.net/",
+    "icon": "fa-solid fa-cubes",
+    "tags": [
+      "cad",
+      "3d",
+      "paramétrico",
+      "opencascade",
+      "engenharia",
+      "modelação"
+    ]
+  },
+  {
+    "name": "SuperSplat Editor",
+    "category": "Fotogrametria & Reconstrução 3D",
+    "description": "Editor open-source para visualização, otimização, edição e exportação de modelos Gaussian Splatting diretamente no navegador.",
+    "url": "https://github.com/playcanvas/supersplat-viewer",
+    "website": "https://superspl.at/editor",
+    "icon": "fa-solid fa-cloud",
+    "tags": [
+      "gaussian splatting",
+      "3d",
+      "fotogrametria",
+      "point cloud",
+      "web",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Graphite",
+    "category": "Design Vetorial",
+    "description": "Editor vetorial open-source com fluxo de trabalho procedural baseado em nós, combinando design gráfico, ilustração e automação visual.",
+    "url": "https://github.com/GraphiteEditor/Graphite",
+    "website": "https://graphite.art/",
+    "icon": "fa-solid fa-bezier-curve",
+    "tags": [
+      "vetorial",
+      "design",
+      "ilustração",
+      "nós",
+      "procedural",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Friction",
+    "category": "Animação",
+    "description": "Ferramenta open-source de motion graphics e animação vetorial baseada em nós, inspirada em fluxos de trabalho procedurais.",
+    "url": "https://github.com/friction2d/friction",
+    "website": "https://friction.graphics/",
+    "icon": "fa-solid fa-diagram-project",
+    "tags": [
+      "motion graphics",
+      "animação",
+      "vetorial",
+      "nós",
+      "design",
+      "opensource"
+    ]
+  },
+  {
+    "name": "ArtCraft",
+    "category": "Design",
+    "description": "Coleção de ferramentas criativas open-source para geração de imagens, edição visual e fluxos de trabalho artísticos assistidos por IA.",
+    "url": "https://github.com/storytold",
+    "website": "https://getartcraft.com/apps",
+    "icon": "fa-solid fa-wand-magic-sparkles",
+    "tags": [
+      "ia",
+      "arte",
+      "imagem",
+      "criatividade",
+      "design",
+      "opensource"
+    ]
+  },
+  {
+    "name": "MapMap",
+    "category": "Video Mapping",
+    "description": "Software open-source de projection mapping que permite projetar vídeos e animações sobre superfícies, objetos e edifícios.",
+    "url": "https://github.com/mapmapteam/mapmap",
+    "website": "https://mapmapteam.github.io/en/",
+    "icon": "fa-solid fa-video",
+    "tags": [
+      "projection mapping",
+      "video mapping",
+      "projeção",
+      "instalações",
+      "arte digital",
+      "audiovisual"
+    ]
+  },
+  {
+    "name": "Meshroom",
+    "category": "Fotogrametria & Reconstrução 3D",
+    "description": "Software open-source de fotogrametria baseado no AliceVision que converte fotografias em modelos 3D através de uma interface visual por nós.",
+    "url": "https://github.com/alicevision/Meshroom",
+    "website": "https://meshroom.org/",
+    "icon": "fa-solid fa-camera-retro",
+    "tags": [
+      "fotogrametria",
+      "3d",
+      "alicevision",
+      "reconstrução",
+      "scan",
+      "mesh"
+    ],
+    "alternatives_to": "RealityCapture, Agisoft Metashape",
+    "license": "MPL-2.0",
+    "language": "C++/Python",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "MyPaint",
+    "category": "Ilustração Digital",
+    "description": "Software open-source de pintura digital focado em desenho artístico, com pincéis avançados e suporte para mesas gráficas.",
+    "url": "https://github.com/mypaint/mypaint",
+    "website": "https://www.mypaint.app/en/",
+    "icon": "fa-solid fa-paintbrush",
+    "tags": [
+      "pintura digital",
+      "ilustração",
+      "desenho",
+      "arte",
+      "tablet",
+      "opensource"
+    ],
+    "alternatives_to": "Adobe Photoshop, Krita",
+    "license": "GPL-2.0",
+    "language": "C/Python",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Oma Design",
+    "category": "Design Gráfico",
+    "description": "Suite criativa nativa para Linux com ferramentas integradas para ilustração, design gráfico, edição visual e criação de conteúdos digitais.",
+    "url": "https://github.com/michaelmonetized/omadesign",
+    "website": "https://omadesign.app/",
+    "icon": "fa-solid fa-palette",
+    "tags": [
+      "design",
+      "linux",
+      "ilustração",
+      "gráficos",
+      "criatividade",
+      "suite"
+    ]
+  },
+  {
+    "name": "Repath Studio",
+    "category": "Design Vetorial",
+    "description": "Editor vetorial baseado no navegador para desenho, edição e otimização de ficheiros SVG, com foco em workflows modernos para web.",
+    "url": "https://github.com/repath-studio/repath-studio",
+    "website": "https://repath.studio/",
+    "icon": "fa-solid fa-bezier-curve",
+    "tags": [
+      "svg",
+      "vetorial",
+      "design",
+      "web",
+      "editor",
+      "gráficos"
+    ]
+  },
+  {
+    "name": "Pencil2D",
+    "category": "Animação",
+    "description": "Software open-source para animação 2D tradicional, permitindo criar desenhos quadro a quadro com ferramentas bitmap e vetoriais.",
+    "url": "https://github.com/pencil2d/pencil",
+    "website": "https://www.pencil2d.org/",
+    "icon": "fa-solid fa-pencil",
+    "tags": [
+      "animação",
+      "2d",
+      "cartoon",
+      "frame-by-frame",
+      "desenho",
+      "opensource"
+    ],
+    "alternatives_to": "Adobe Animate, Toon Boom Harmony",
+    "license": "GPL-2.0",
+    "language": "C++/Qt",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Glaxnimate",
+    "category": "Animação",
+    "description": "Software open-source para animação vetorial 2D, compatível com Lottie, permitindo criar motion graphics para web e aplicações.",
+    "website": "https://glaxnimate.org/",
+    "icon": "fa-solid fa-film",
+    "tags": [
+      "animação",
+      "2d",
+      "lottie",
+      "motion graphics",
+      "vetorial",
+      "opensource"
+    ],
+    "alternatives_to": "Adobe After Effects (Lottie)",
+    "license": "GPL-3.0",
+    "language": "C++/Qt",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Candlestick",
+    "category": "Design Gráfico",
+    "description": "Aplicação open-source para criação de autocolantes, ícones e elementos gráficos, com ferramentas simples para design visual.",
+    "url": "https://github.com/Candlestickers/Candlestick",
+    "website": "https://candlestickers.app/",
+    "icon": "fa-solid fa-stamp",
+    "tags": [
+      "stickers",
+      "autocolantes",
+      "design",
+      "ícones",
+      "gráficos",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Mitsuba 3",
+    "category": "Rendering",
+    "description": "Renderizador open-source avançado para renderização direta e inversa, utilizado em visualização física, investigação gráfica e simulação de luz.",
+    "url": "https://github.com/mitsuba-renderer/mitsuba3",
+    "website": "https://www.mitsuba-renderer.org/",
+    "icon": "fa-solid fa-lightbulb",
+    "tags": [
+      "render",
+      "3d",
+      "path tracing",
+      "simulação",
+      "iluminação",
+      "research"
+    ],
+    "alternatives_to": "V-Ray, Mitsuba (research)",
+    "license": "BSD-3-Clause",
+    "language": "C++/Python",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "LuxCoreRender",
+    "category": "Rendering",
+    "description": "Renderizador open-source fisicamente baseado que utiliza path tracing e algoritmos avançados para produzir imagens fotorrealistas.",
+    "url": "https://github.com/LuxCoreRender/LuxCore",
+    "website": "https://luxcorerender.org/",
+    "icon": "fa-solid fa-lightbulb",
+    "tags": [
+      "render",
+      "3d",
+      "path tracing",
+      "fotorrealismo",
+      "arquitetura",
+      "opensource"
+    ],
+    "alternatives_to": "V-Ray, Corona Renderer, Cycles",
+    "license": "GPL-3.0",
+    "language": "C++",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Malt",
+    "category": "Rendering",
+    "description": "Motor de renderização open-source não fotorrealista (NPR) integrado com Blender, focado em estilos artísticos, ilustração técnica e produção visual estilizada.",
+    "url": "https://github.com/bnpr/Malt",
+    "website": "https://malt3d.com/",
+    "icon": "fa-solid fa-brush",
+    "tags": [
+      "render",
+      "npr",
+      "blender",
+      "toon",
+      "ilustração",
+      "3d"
+    ]
+  },
+  {
+    "name": "SindriCAD",
+    "category": "CAD 3D",
+    "description": "Software CAD 3D open-source desenvolvido para modelação paramétrica, prototipagem e conceção mecânica, baseado em tecnologias livres.",
+    "url": "https://github.com/MakerViking/sindricad",
+    "icon": "fa-solid fa-cubes",
+    "tags": [
+      "cad",
+      "3d",
+      "paramétrico",
+      "engenharia",
+      "mecânica",
+      "opensource"
+    ]
+  },
+  {
+    "name": "OfficeClone®",
+    "category": "Produtividade",
+    "description": "Suíte Completa de Produtividade Web, CAD, 3D & Design de código aberto.",
+    "website": "https://4u.ia.br/app/office/",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "web",
+      "suíte",
+      "produtividade"
+    ]
+  },
+  {
+    "name": "GPSBabel",
+    "category": "GPS",
     "description": "Convert, upload, download data from GPS and Map programs",
     "url": "https://github.com/GPSBabel/gpsbabel",
     "website": "https://www.gpsbabel.org",
     "icon": "fa-solid fa-location-dot",
-    "tags": ["gps", "mapas", "conversão", "gis"]
+    "tags": [
+      "gps",
+      "mapas",
+      "conversão",
+      "gis"
+    ],
+    "alternatives_to": "ExpertGPS, Garmin BaseCamp",
+    "license": "GPL-2.0",
+    "language": "C++",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
   },
-{
+  {
     "name": "RustGIS",
     "category": "SIG",
     "description": "Ferramenta geoespacial e de sistemas de informação geográfica de código aberto desenvolvida em Rust.",
     "url": "https://github.com/opengeos/RustGIS",
     "website": "https://web.rustgis.app/",
     "icon": "fa-solid fa-earth-americas",
-    "tags": ["gis", "rust", "mapas", "geespacial"]
+    "tags": [
+      "gis",
+      "rust",
+      "mapas",
+      "geespacial"
+    ],
+    "alternatives_to": "ArcGIS, QGIS (web)",
+    "license": "MIT/Apache-2.0",
+    "language": "Rust",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
   },
-{
+  {
     "name": "UPBGE",
     "category": "Engine",
     "description": "Fork de código aberto do Blender focado em desenvolvimento de jogos interativos com motor gráfico integrado.",
     "url": "https://github.com/upbge",
     "website": "https://upbge.org",
     "icon": "fa-solid fa-gamepad",
-    "tags": ["3d", "jogos", "motor", "blender"]
+    "tags": [
+      "3d",
+      "jogos",
+      "motor",
+      "blender"
+    ],
+    "alternatives_to": "Unity, Unreal Engine, Godot",
+    "license": "GPL-3.0",
+    "language": "C++",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
   },
-{
+  {
     "name": "Range Engine",
     "category": "Engine",
     "description": "Motor de jogo 3D de código aberto leve e poderoso, ideal para criadores indie com suporte a Python e lógica visual.",
     "url": "https://github.com/rangeengine",
     "website": "https://rangeengine.org",
     "icon": "fa-solid fa-gamepad",
-    "tags": ["3d", "jogos", "motor", "indie", "python"]
+    "tags": [
+      "3d",
+      "jogos",
+      "motor",
+      "indie",
+      "python"
+    ]
   },
-{
-  "name": "Building Design",
-  "category": "BIM",
-  "description": "Ferramenta open-source de desenho arquitetónico baseada na web, integrada no projeto Puter Everything.",
-  "url": "https://github.com/HeyPuter/everything/tree/main/src/building-design",
-  "website": "https://bd.puter.com/",
-  "icon": "fa-solid fa-building",
-  "tags": ["cad", "arquitetura", "web", "open-source"]
-},
-{
-  "name": "SolidCraft",
-  "category": "CAD 3D",
-  "description": "CAD paramétrico 3D open-source desenvolvido em Rust, disponível para desktop e web, com suporte para automação através de MCP.",
-  "url": "https://github.com/tangency-labs/solidcraft",
-  "website": "https://solidcraft.io/",
-  "icon": "fa-solid fa-cube",
-  "tags": ["cad", "paramétrico", "rust", "3d", "open-source"]
-},
-{
-  "name": "CadCraftStudio",
-  "category": "CAD/BIM",
-  "description": "Plataforma open-source que reúne ferramentas CAD e BIM de código aberto para arquitetura, engenharia e design.",
-  "url": "https://github.com/getcadcraft",
-  "website": "https://getcadcraft.com/apps",
-  "icon": "fa-solid fa-cube",
-  "tags": ["cad", "bim", "open-source", "arquitetura", "engenharia"]
-},
-{
-  "name": "Bonsai BIM",
-  "category": "BIM",
-  "description": "Plataforma OpenBIM de código aberto para modelação, gestão e documentação de projetos BIM baseada em formatos abertos.",
-  "url": "https://github.com/ifcopenshell/ifcopenshell",
-  "website": "https://bonsaibim.org/",
-  "icon": "fa-solid fa-building",
-  "tags": ["bim", "openbim", "ifc", "arquitetura", "engenharia"]
-},
-{
-  "name": "Modlumi",
-  "category": "3D",
-  "description": "Ferramenta de modelação 3D prática e intuitiva, focada em fluxos de trabalho simples e eficientes para criação de modelos tridimensionais.",
-  "website": "https://modlumi.com/",
-  "icon": "fa-solid fa-cube",
-  "tags": ["3d", "modelação", "design", "cad", "open-source"]
-},
-{
-  "name": "TraceDraw",
-  "category": "Design Vetorial",
-  "description": "Editor vetorial open-source executado no navegador, concebido para ilustração, desenho técnico e criação gráfica, constituindo uma alternativa leve ao CorelDRAW.",
-  "url": "https://github.com/igtoth/tracedraw",
-  "website": "https://igtoth.github.io/tracedraw/",
-  "icon": "fa-solid fa-bezier-curve",
-  "tags": ["vetorial", "ilustração", "design gráfico", "coreldraw", "svg", "web"]
-},
-{
-  "name": "BIMCraft",
-  "category": "BIM",
-  "description": "Projeto open-source de Building Information Modeling desenvolvido em Rust, inspirado no fluxo de trabalho do Revit e concebido para automação por agentes.",
-  "url": "https://github.com/IPedrax/BIMCraft",
-  "website": "https://clonesof.com/bimcraft/",
-  "icon": "fa-solid fa-building-circle-check",
-  "tags": ["bim", "revit", "rust", "aec", "arquitetura", "opensource"]
-},
-{
-  "name": "CreaBIM",
-  "category": "BIM",
-  "description": "Modelador BIM open-source (GPL-3.0) em Rust para arquitetos, com edição ao estilo Blender: um único modelo gera 3D, plantas, cortes, elevações, pranchas, tabelas, quantitativos e IFC. Offline, com CLI e formato JSON aberto para automação.",
-  "url": "https://github.com/chopinregis/CreaBIM",
-  "website": "https://chopinregis.github.io/CreaBIM/",
-  "icon": "fa-solid fa-building-circle-check",
-  "tags": ["bim", "rust", "ifc", "blender", "cad", "aec", "arquitetura", "opensource"]
-},
-{
-  "name": "Lapin",
-  "category": "BIM",
-  "description": "Modelador BIM clássico open-source (MIT, helpware) nativo em IFC, para arquitetos e engenheiros: motor próprio em C#/.NET 10 com kernel B-rep e interface React + three.js em janela Tauri, ao estilo Revit. Módulos de arquitetura, estrutura (cargas e combinações EN 1990), desenho, fases e custos, com scripting Python, nuvens de pontos e loja de extensões.",
-  "url": "https://github.com/Ciuntuc-BIM-Studio/lapin",
-  "website": "https://forum.lapinbim.com/",
-  "icon": "fa-solid fa-building-circle-check",
-  "tags": ["bim", "ifc", "revit", "aec", "arquitetura", "csharp", "typescript", "opensource"]
-},
-{
-  "name": "ConstructCraft",
-  "category": "BIM",
-  "description": "Software BIM open-source (GPL-3.0) em Rust (egui + wgpu), independente de fornecedores comerciais: um único modelo paramétrico gera plantas, cortes, elevações, 3D, tabelas e pranchas, com importação/exportação IFC. Interface familiar ao estilo Revit e automação por CLI, scripts Lua e servidor MCP para agentes de IA.",
-  "url": "https://github.com/francisreboucas/constructcraft",
-  "website": "https://francisreboucas.github.io/constructcraft",
-  "icon": "fa-solid fa-building-circle-check",
-  "tags": ["bim", "revit", "rust", "ifc", "mcp", "aec", "arquitetura", "opensource"]
-},
-{
-  "name": "BIM Riviera",
-  "category": "BIM",
-  "description": "Projeto open-source BIM focado em modelação de edifícios, interoperabilidade e desenvolvimento de fluxos de trabalho para arquitetura, engenharia e construção.",
-  "url": "https://github.com/Rational-Boxes/BIM_Riviera",
-  "website": "https://bimriviera.com/",
-  "icon": "fa-solid fa-building",
-  "tags": ["bim", "aec", "ifc", "arquitetura", "engenharia", "opensource"]
-},
-{
-  "name": "Tequila",
-  "category": "Rendering",
-  "description": "Software open-source (Apache-2.0) de renderização de produtos em Rust para Windows, macOS e Linux, ao estilo KeyShot: importa modelos CAD (STEP, IGES, Rhino, Blender, glTF, FBX, IFC…), aplica materiais reais e iluminação HDRI, e renderiza com Cycles (GPU/CPU) ou path tracer próprio, com o resultado ao vivo no viewport. Inclui editor UV, exportação web/USDZ para AR e automação por agentes via MCP, scripting Python e CLI.",
-  "url": "https://github.com/ifpintac/tequila",
-  "website": "https://ifpintac.github.io/tequila/",
-  "icon": "fa-solid fa-camera",
-  "tags": ["rendering", "3d", "cad", "rust", "cycles", "path-tracing", "mcp", "opensource"]
-},
-{
-  "name": "OpenConstructionERP",
-  "category": "Gestão de Obras",
-  "description": "ERP open-source (AGPL-3.0) para a construção, auto-hospedado: mais de 225 módulos para medições/takeoff em PDF, DWG, RVT e IFC, mapas de quantidades (BOQ), orçamentação com mais de 120 mil itens de custo (incl. SINAPI), cronogramas 4D, modelo de custos 5D, concursos e gestão de obra. Backend Python/FastAPI + frontend React/TypeScript, com API REST, webhooks e IA opcional; instala via pip, Docker ou app desktop.",
-  "url": "https://github.com/datadrivenconstruction/OpenConstructionERP",
-  "website": "https://openconstructionerp.com/pt/",
-  "icon": "fa-solid fa-list-check",
-  "tags": ["erp", "construcao", "boq", "bim", "4d", "5d", "python", "opensource"]
-},
-{
-  "name": "Engineering on Web",
-  "category": "FEA",
-  "description": "Plataforma online que reúne CAD 3D paramétrico, análise por elementos finitos (FEA), estatística industrial, SCADA e design PCB diretamente no navegador.",
-  "url": "https://engineeringonweb.com/",
-  "website": "https://engineeringonweb.com/fea/app2.php",
-  "icon": "fa-solid fa-gears",
-  "tags": ["cad", "fea", "cfd", "pcb", "scada", "engenharia", "web", "simulação"]
-},
-{
-  "name": "FieldCraft",
-  "category": "FEA",
-  "description": "Plataforma open-source desenvolvida em Rust para modelação paramétrica, malhagem automática, análise estrutural (FEA), transferência térmica e CFD baseado em lattice Boltzmann.",
-  "url": "https://github.com/tangency-labs/fieldcraft",
-  "website": "https://tangency-labs.github.io/fieldcraft/",
-  "icon": "fa-solid fa-wave-square",
-  "tags": ["cae", "fea", "cfd", "simulação", "engenharia", "rust", "malhagem", "opencascade"]
-},
-{
-  "name": "OpenArchBIM",
-  "category": "BIM",
-  "description": "Software BIM open-source para arquitetos com suporte para paredes, pisos, coberturas, famílias, folhas, mapas de quantidades e IFC, desenvolvido em Rust.",
-  "url": "https://github.com/kristiangl/OpenArchBIM",
-  "website": "https://openarchbim.com/",
-  "icon": "fa-solid fa-building-columns",
-  "tags": ["bim", "ifc", "arquitetura", "rust", "openbim", "aec", "quantidades", "documentação"]
-},
-{
-  "name": "Arch3D",
-  "category": "BIM",
-  "description": "Plataforma BIM open-source leve e rápida desenvolvida em Rust e OpenGL para modelação, visualização e autoria de projetos de arquitetura.",
-  "url": "https://github.com/dsalesarchitect/arch3d",
-  "website": "https://dsalesarchitect.github.io/arch3d/",
-  "icon": "fa-solid fa-cube",
-  "tags": ["bim", "arquitetura", "rust", "opengl", "aec", "modelação", "opensource"]
-},
-{
-  "name": "Hestia",
-  "category": "BIM",
-  "description": "Plataforma BIM open-source baseada no navegador para arquitetura residencial, com renderização acelerada por GPU e núcleo geométrico independente da interface.",
-  "url": "https://github.com/engdennylsonsantos-cloud/Hestia",
-  "website": "https://www.hestiabim.com/",
-  "icon": "fa-solid fa-house-chimney",
-  "tags": ["bim", "web", "arquitetura", "gpu", "rust", "openbim", "residencial", "opensource"]
-},
-{
-  "name": "SketchCraft",
-  "category": "3D",
-  "description": "Modelador 3D gratuito que permite desenhar contornos 2D e convertê-los rapidamente em geometria 3D através de operações de extrusão.",
-  "url": "https://github.com/jasonsutter87/sketchcraft",
-  "website": "https://trysketchcraft.com/",
-  "icon": "fa-solid fa-pencil-ruler",
-  "tags": ["3d", "modelação", "cad", "extrusão", "browser", "opensource"]
-},
-{
-  "name": "SplatCraft",
-  "category": "Fotogrametria & Reconstrução 3D",
-  "description": "Estúdio open-source multiplataforma para Gaussian Splatting que permite importar fotografias e vídeos, alinhar câmaras, treinar modelos com pré-visualização em tempo real e exportar resultados.",
-  "url": "https://github.com/fabianfreund/SplatCraft",
-  "icon": "fa-solid fa-cloud",
-  "tags": ["gaussian splatting", "fotogrametria", "3d", "reconstrução", "point cloud", "nerf", "visualização", "opensource"]
-},
-{
-  "name": "Chili3D",
-  "category": "CAD 3D",
-  "description": "Software CAD 3D open-source baseado no navegador, com modelação paramétrica, modelação direta e assistência por IA integrada.",
-  "url": "https://github.com/xiangechen/chili3d",
-  "website": "https://chili3d.com/",
-  "icon": "fa-solid fa-cube",
-  "tags": ["cad", "3d", "paramétrico", "ia", "browser", "opencascade", "webassembly", "opensource"]
-},
-{
-  "name": "MLightCAD Studio",
-  "category": "CAD",
-  "description": "Editor e visualizador DWG/DXF offline desenvolvido com Tauri e Vue, com suporte para ficheiros locais, menus nativos e funcionamento multiplataforma.",
-  "url": "https://github.com/mlightcad/mlightcad-studio",
-  "website": "https://mlightcad.com/cad-viewer/cad-viewer/",
-  "icon": "fa-solid fa-compass-drafting",
-  "tags": ["cad", "dwg", "dxf", "2d", "desktop", "tauri", "vue", "opensource"]
-},
-{
-  "name": "Picasso Suite",
-  "category": "Vídeo",
-  "description": "Editor de vídeo não linear open-source desenvolvido em Rust, com interface inspirada no DaVinci Resolve, suporte FFmpeg, exportação H.264/H.265 e importação de projetos .drp.",
-  "url": "https://github.com/fabox-os/Picasso-Suite",
-  "website": "https://fabox-os.github.io/Picasso-Suite/",
-  "icon": "fa-solid fa-film",
-  "tags": ["vídeo", "edição", "rust", "ffmpeg", "davinci resolve", "h264", "h265", "opensource"]
-},
-{
-  "name": "BIMROCKET",
-  "category": "BIM",
-  "description": "Plataforma open-source para gestão de projetos BIM, visualização, edição e análise de modelos IFC, com suporte para BCF e bases de dados.",
-  "url": "https://github.com/bimrocket/bimrocket",
-  "website": "https://bimrocket.org/en/",
-  "icon": "fa-solid fa-building-circle-check",
-  "tags": ["bim", "ifc", "bcf", "openbim", "gestão de projetos", "visualização", "colaboração", "opensource"]
-},
-{
-  "name": "liteAECO",
-  "category": "AEC",
-  "description": "Conjunto de ferramentas gratuitas para arquitetura, engenharia, construção e operações (AECO), executadas localmente no navegador sem registo ou dependência da cloud.",
-  "url": "https://github.com/ltorrecilla/liteaeco",
-  "website": "https://liteaeco.com/",
-  "icon": "fa-solid fa-screwdriver-wrench",
-  "tags": ["aec", "arquitetura", "engenharia", "construção", "browser", "offline", "ifc", "opensource"]
-},
-{
-  "name": "PlanTo3D",
-  "category": "ArchViz",
-  "description": "Conversor open-source de plantas 2D para modelos 3D interativos, permitindo gerar e visualizar espaços arquitetónicos diretamente no navegador.",
-  "url": "https://github.com/argaurshar/planto3d",
-  "website": "https://argaurshar.github.io/planto3d/",
-  "icon": "fa-solid fa-house-chimney-window",
-  "tags": ["floorplan", "3d", "arquitetura", "planta", "threejs", "web", "visualização", "opensource"]
-},
-{
-  "name": "OpenCalque",
-  "category": "CAD",
-  "description": "Editor arquitetónico 2D open-source com interface inspirada no Figma, CLI local e fluxos de trabalho otimizados para utilizadores e agentes de IA.",
-  "url": "https://github.com/laurent512/opencalque",
-  "website": "https://opencalque.com/",
-  "icon": "fa-solid fa-pencil-ruler",
-  "tags": ["cad", "2d", "arquitetura", "figma", "ia", "browser", "editor", "opensource"]
-},
-{
-  "name": "Simpler",
-  "category": "Rendering",
-  "description": "Software gratuito de renderização fotorrealista concebido para simplificar a criação de imagens 3D de elevada qualidade através de uma interface intuitiva.",
-  "url": "https://github.com/lucarodolfi1970/Simpler",
-  "website": "https://www.rodluc.com/simpler/en/index.html",
-  "icon": "fa-solid fa-camera",
-  "tags": ["render", "3d", "fotorrealismo", "visualização", "arquitetura", "design", "opensource"]
-},
-{
-  "name": "Baukit",
-  "category": "Outros Softs",
-  "description": "Aplicação web para desenhar habitações, visualizar modelos em 3D e obter estimativas de custos de construção num único fluxo de trabalho.",
-  "website": "https://baukit.app/pt",
-  "icon": "fa-solid fa-house",
-  "tags": ["arquitetura", "3d", "orçamentação", "habitação", "planeamento", "construção", "web"]
-},
-{
-  "name": "ArchLang",
-  "category": "Outros Softs",
-  "description": "Linguagem open-source para criar plantas arquitetónicas através de código. Permite gerar plantas cotadas em SVG, DXF e PDF a partir de descrições textuais e fluxos de IA.",
-  "url": "https://github.com/ChanMeng666/archlang",
-  "website": "https://archlang.uk/",
-  "icon": "fa-solid fa-ruler-combined",
-  "tags": ["arquitetura", "floorplan", "cad", "dxf", "svg", "pdf", "ai", "plan as code"]
-},
-{
-  "name": "OpenTakeoff",
-  "category": "Gestão de Obras",
-  "description": "Plataforma open-source para medições, estimativas e propostas de construção, com suporte para análise de desenhos e integração com agentes de IA através de MCP.",
-  "url": "https://github.com/kentucky-ai/opentakeoff",
-  "website": "https://kentucky-ai.com/",
-  "icon": "fa-solid fa-ruler-combined",
-  "tags": ["takeoff", "orçamentação", "medições", "construção", "mcp", "ia", "estimativas", "opensource"]
-},
-{
-  "name": "WandameJackson",
-  "category": "Outros Softs",
-  "description": "Editor e visualizador de espaços arquitetónicos em 3D, permitindo criar, configurar e explorar divisões e interiores através de uma interface interativa.",
-  "url": "https://github.com/praneettigga/WandameJackson",
-  "icon": "fa-solid fa-couch",
-  "tags": ["arquitetura", "3d", "interiores", "room editor", "floorplan", "visualização", "web", "opensource"]
-},
-{
-  "name": "PDF2Takeoff",
-  "category": "Gestão de Obras",
-  "description": "Ferramenta open-source para medições de construção diretamente no navegador a partir de PDFs, digitalizações e ficheiros DXF, com exportação para Excel e integração MCP.",
-  "url": "https://github.com/ajflow/pdf2takeoff",
-  "website": "https://pdf2takeoff.com/",
-  "icon": "fa-solid fa-ruler-combined",
-  "tags": ["takeoff", "medições", "pdf", "dxf", "orçamentação", "excel", "mcp", "construção"]
-},
-{
-  "name": "RedColumn",
-  "category": "Gestão de Obras",
-  "description": "Ferramenta open-source para anotação, revisão e marcação de PDFs no setor AEC, permitindo medições, comentários e fluxos de trabalho colaborativos.",
-  "url": "https://github.com/ColbyGallagher/redcolumn",
-  "website": "https://redcolumn-web.vercel.app/",
-  "icon": "fa-solid fa-file-pdf",
-  "tags": ["aec", "pdf", "markup", "revisão", "anotações", "construção", "engenharia", "opensource"]
-},
-{
-  "name": "Rigby2D",
-  "category": "Animação",
-  "description": "Editor open-source de animação esquelética 2D para jogos e cinema, com AutoRig para PSDs em camadas, IK, física, lip-sync por áudio e exportação para múltiplos motores.",
-  "url": "https://github.com/jaisurya-dev-art/rigby2d",
-  "website": "https://rigby2d.com/",
-  "icon": "fa-solid fa-person-running",
-  "tags": ["animação", "2d", "rigging", "ik", "lip-sync", "godot", "unity", "gamedev"]
-},
-{
-  "name": "OpenConstructionDesign",
-  "category": "BIM",
-  "description": "Editor CAD/BIM open-source que permite a utilizadores e agentes de IA trabalhar sobre o mesmo modelo, com suporte para desktop, navegador, CLI, MCP, IFC e integração ERP.",
-  "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign",
-  "website": "https://openconstructiondesign.com/",
-  "icon": "fa-solid fa-building-circle-arrow-right",
-  "tags": ["cad", "bim", "ifc", "mcp", "ia", "erp", "aec", "opensource"]
-},
-{
-  "name": "Rodeo",
-  "category": "BIM",
-  "description": "Plataforma open-source de desenho e modelação 3D executada no navegador, com suporte para Vectorworks, DWG, Revit, Archicad, SketchUp, IFC e outros formatos.",
-  "url": "https://github.com/rodeobuild/rodeo",
-  "website": "https://rodeo.build/",
-  "icon": "fa-solid fa-cube",
-  "tags": ["cad", "bim", "3d", "ifc", "dwg", "revit", "vectorworks", "browser"]
-},
-{
-  "name": "Layerling",
-  "category": "CAD",
-  "description": "Software CAD 3D simples e open-source para impressão 3D, permitindo criar modelos através de perfis, extrusões e operações geométricas diretamente no navegador.",
-  "url": "https://github.com/henmedia/layerling",
-  "website": "https://layerling.com/",
-  "icon": "fa-solid fa-cubes",
-  "tags": ["cad", "3d", "impressão 3d", "modelação", "browser", "maker", "opensource"]
-},
-{
-  "name": "SOMA",
-  "category": "CAD 3D",
-  "description": "Aplicação desktop open-source para criar modelos 3D paramétricos com CadQuery, permitindo colaboração com agentes de IA e programação assistida.",
-  "url": "https://github.com/Kai-Jungsthoefel/SOMA",
-  "website": "https://somacad.app/",
-  "icon": "fa-solid fa-cube",
-  "tags": ["cadquery", "cad", "3d", "paramétrico", "ia", "python", "modelação", "opensource"]
-},
-{
-  "name": "ProcThreeTree",
-  "category": "3D",
-  "description": "Ferramenta open-source baseada em Three.js para geração procedural de árvores e vegetação 3D, com parâmetros ajustáveis e visualização em tempo real.",
-  "url": "https://github.com/SamG-Coder/ProcThreeTree",
-  "website": "https://samg-coder.github.io/ProcThreeTree/",
-  "icon": "fa-solid fa-tree",
-  "tags": ["3d", "árvores", "vegetação", "procedural", "threejs", "webgl", "paisagismo", "opensource"]
-}
+  {
+    "name": "Building Design",
+    "category": "BIM",
+    "description": "Ferramenta open-source de desenho arquitetónico baseada na web, integrada no projeto Puter Everything.",
+    "url": "https://github.com/HeyPuter/everything/tree/main/src/building-design",
+    "website": "https://bd.puter.com/",
+    "icon": "fa-solid fa-building",
+    "tags": [
+      "cad",
+      "arquitetura",
+      "web",
+      "open-source"
+    ]
+  },
+  {
+    "name": "SolidCraft",
+    "category": "CAD 3D",
+    "description": "CAD paramétrico 3D open-source desenvolvido em Rust, disponível para desktop e web, com suporte para automação através de MCP.",
+    "url": "https://github.com/tangency-labs/solidcraft",
+    "website": "https://solidcraft.io/",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "cad",
+      "paramétrico",
+      "rust",
+      "3d",
+      "open-source"
+    ]
+  },
+  {
+    "name": "CadCraftStudio",
+    "category": "CAD/BIM",
+    "description": "Plataforma open-source que reúne ferramentas CAD e BIM de código aberto para arquitetura, engenharia e design.",
+    "url": "https://github.com/getcadcraft",
+    "website": "https://getcadcraft.com/apps",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "cad",
+      "bim",
+      "open-source",
+      "arquitetura",
+      "engenharia"
+    ]
+  },
+  {
+    "name": "Bonsai BIM",
+    "category": "BIM",
+    "description": "Plataforma OpenBIM de código aberto para modelação, gestão e documentação de projetos BIM baseada em formatos abertos.",
+    "url": "https://github.com/ifcopenshell/ifcopenshell",
+    "website": "https://bonsaibim.org/",
+    "icon": "fa-solid fa-building",
+    "tags": [
+      "bim",
+      "openbim",
+      "ifc",
+      "arquitetura",
+      "engenharia"
+    ],
+    "alternatives_to": "Autodesk Revit, ArchiCAD",
+    "license": "LGPL-3.0",
+    "language": "Python",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ]
+  },
+  {
+    "name": "Modlumi",
+    "category": "3D",
+    "description": "Ferramenta de modelação 3D prática e intuitiva, focada em fluxos de trabalho simples e eficientes para criação de modelos tridimensionais.",
+    "website": "https://modlumi.com/",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "3d",
+      "modelação",
+      "design",
+      "cad",
+      "open-source"
+    ]
+  },
+  {
+    "name": "TraceDraw",
+    "category": "Design Vetorial",
+    "description": "Editor vetorial open-source executado no navegador, concebido para ilustração, desenho técnico e criação gráfica, constituindo uma alternativa leve ao CorelDRAW.",
+    "url": "https://github.com/igtoth/tracedraw",
+    "website": "https://igtoth.github.io/tracedraw/",
+    "icon": "fa-solid fa-bezier-curve",
+    "tags": [
+      "vetorial",
+      "ilustração",
+      "design gráfico",
+      "coreldraw",
+      "svg",
+      "web"
+    ]
+  },
+  {
+    "name": "BIMCraft",
+    "category": "BIM",
+    "description": "Projeto open-source de Building Information Modeling desenvolvido em Rust, inspirado no fluxo de trabalho do Revit e concebido para automação por agentes.",
+    "url": "https://github.com/IPedrax/BIMCraft",
+    "website": "https://clonesof.com/bimcraft/",
+    "icon": "fa-solid fa-building-circle-check",
+    "tags": [
+      "bim",
+      "revit",
+      "rust",
+      "aec",
+      "arquitetura",
+      "opensource"
+    ]
+  },
+  {
+    "name": "CreaBIM",
+    "category": "BIM",
+    "description": "Modelador BIM open-source (GPL-3.0) em Rust para arquitetos, com edição ao estilo Blender: um único modelo gera 3D, plantas, cortes, elevações, pranchas, tabelas, quantitativos e IFC. Offline, com CLI e formato JSON aberto para automação.",
+    "url": "https://github.com/chopinregis/CreaBIM",
+    "website": "https://chopinregis.github.io/CreaBIM/",
+    "icon": "fa-solid fa-building-circle-check",
+    "tags": [
+      "bim",
+      "rust",
+      "ifc",
+      "blender",
+      "cad",
+      "aec",
+      "arquitetura",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Lapin",
+    "category": "BIM",
+    "description": "Modelador BIM clássico open-source (MIT, helpware) nativo em IFC, para arquitetos e engenheiros: motor próprio em C#/.NET 10 com kernel B-rep e interface React + three.js em janela Tauri, ao estilo Revit. Módulos de arquitetura, estrutura (cargas e combinações EN 1990), desenho, fases e custos, com scripting Python, nuvens de pontos e loja de extensões.",
+    "url": "https://github.com/Ciuntuc-BIM-Studio/lapin",
+    "website": "https://forum.lapinbim.com/",
+    "icon": "fa-solid fa-building-circle-check",
+    "tags": [
+      "bim",
+      "ifc",
+      "revit",
+      "aec",
+      "arquitetura",
+      "csharp",
+      "typescript",
+      "opensource"
+    ]
+  },
+  {
+    "name": "ConstructCraft",
+    "category": "BIM",
+    "description": "Software BIM open-source (GPL-3.0) em Rust (egui + wgpu), independente de fornecedores comerciais: um único modelo paramétrico gera plantas, cortes, elevações, 3D, tabelas e pranchas, com importação/exportação IFC. Interface familiar ao estilo Revit e automação por CLI, scripts Lua e servidor MCP para agentes de IA.",
+    "url": "https://github.com/francisreboucas/constructcraft",
+    "website": "https://francisreboucas.github.io/constructcraft",
+    "icon": "fa-solid fa-building-circle-check",
+    "tags": [
+      "bim",
+      "revit",
+      "rust",
+      "ifc",
+      "mcp",
+      "aec",
+      "arquitetura",
+      "opensource"
+    ]
+  },
+  {
+    "name": "BIM Riviera",
+    "category": "BIM",
+    "description": "Projeto open-source BIM focado em modelação de edifícios, interoperabilidade e desenvolvimento de fluxos de trabalho para arquitetura, engenharia e construção.",
+    "url": "https://github.com/Rational-Boxes/BIM_Riviera",
+    "website": "https://bimriviera.com/",
+    "icon": "fa-solid fa-building",
+    "tags": [
+      "bim",
+      "aec",
+      "ifc",
+      "arquitetura",
+      "engenharia",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Tequila",
+    "category": "Rendering",
+    "description": "Software open-source (Apache-2.0) de renderização de produtos em Rust para Windows, macOS e Linux, ao estilo KeyShot: importa modelos CAD (STEP, IGES, Rhino, Blender, glTF, FBX, IFC…), aplica materiais reais e iluminação HDRI, e renderiza com Cycles (GPU/CPU) ou path tracer próprio, com o resultado ao vivo no viewport. Inclui editor UV, exportação web/USDZ para AR e automação por agentes via MCP, scripting Python e CLI.",
+    "url": "https://github.com/ifpintac/tequila",
+    "website": "https://ifpintac.github.io/tequila/",
+    "icon": "fa-solid fa-camera",
+    "tags": [
+      "rendering",
+      "3d",
+      "cad",
+      "rust",
+      "cycles",
+      "path-tracing",
+      "mcp",
+      "opensource"
+    ]
+  },
+  {
+    "name": "OpenConstructionERP",
+    "category": "Gestão de Obras",
+    "description": "ERP open-source (AGPL-3.0) para a construção, auto-hospedado: mais de 225 módulos para medições/takeoff em PDF, DWG, RVT e IFC, mapas de quantidades (BOQ), orçamentação com mais de 120 mil itens de custo (incl. SINAPI), cronogramas 4D, modelo de custos 5D, concursos e gestão de obra. Backend Python/FastAPI + frontend React/TypeScript, com API REST, webhooks e IA opcional; instala via pip, Docker ou app desktop.",
+    "url": "https://github.com/datadrivenconstruction/OpenConstructionERP",
+    "website": "https://openconstructionerp.com/pt/",
+    "icon": "fa-solid fa-list-check",
+    "tags": [
+      "erp",
+      "construcao",
+      "boq",
+      "bim",
+      "4d",
+      "5d",
+      "python",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Engineering on Web",
+    "category": "FEA",
+    "description": "Plataforma online que reúne CAD 3D paramétrico, análise por elementos finitos (FEA), estatística industrial, SCADA e design PCB diretamente no navegador.",
+    "url": "https://engineeringonweb.com/",
+    "website": "https://engineeringonweb.com/fea/app2.php",
+    "icon": "fa-solid fa-gears",
+    "tags": [
+      "cad",
+      "fea",
+      "cfd",
+      "pcb",
+      "scada",
+      "engenharia",
+      "web",
+      "simulação"
+    ]
+  },
+  {
+    "name": "FieldCraft",
+    "category": "FEA",
+    "description": "Plataforma open-source desenvolvida em Rust para modelação paramétrica, malhagem automática, análise estrutural (FEA), transferência térmica e CFD baseado em lattice Boltzmann.",
+    "url": "https://github.com/tangency-labs/fieldcraft",
+    "website": "https://tangency-labs.github.io/fieldcraft/",
+    "icon": "fa-solid fa-wave-square",
+    "tags": [
+      "cae",
+      "fea",
+      "cfd",
+      "simulação",
+      "engenharia",
+      "rust",
+      "malhagem",
+      "opencascade"
+    ]
+  },
+  {
+    "name": "OpenArchBIM",
+    "category": "BIM",
+    "description": "Software BIM open-source para arquitetos com suporte para paredes, pisos, coberturas, famílias, folhas, mapas de quantidades e IFC, desenvolvido em Rust.",
+    "url": "https://github.com/kristiangl/OpenArchBIM",
+    "website": "https://openarchbim.com/",
+    "icon": "fa-solid fa-building-columns",
+    "tags": [
+      "bim",
+      "ifc",
+      "arquitetura",
+      "rust",
+      "openbim",
+      "aec",
+      "quantidades",
+      "documentação"
+    ]
+  },
+  {
+    "name": "Arch3D",
+    "category": "BIM",
+    "description": "Plataforma BIM open-source leve e rápida desenvolvida em Rust e OpenGL para modelação, visualização e autoria de projetos de arquitetura.",
+    "url": "https://github.com/dsalesarchitect/arch3d",
+    "website": "https://dsalesarchitect.github.io/arch3d/",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "bim",
+      "arquitetura",
+      "rust",
+      "opengl",
+      "aec",
+      "modelação",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Hestia",
+    "category": "BIM",
+    "description": "Plataforma BIM open-source baseada no navegador para arquitetura residencial, com renderização acelerada por GPU e núcleo geométrico independente da interface.",
+    "url": "https://github.com/engdennylsonsantos-cloud/Hestia",
+    "website": "https://www.hestiabim.com/",
+    "icon": "fa-solid fa-house-chimney",
+    "tags": [
+      "bim",
+      "web",
+      "arquitetura",
+      "gpu",
+      "rust",
+      "openbim",
+      "residencial",
+      "opensource"
+    ]
+  },
+  {
+    "name": "SketchCraft",
+    "category": "3D",
+    "description": "Modelador 3D gratuito que permite desenhar contornos 2D e convertê-los rapidamente em geometria 3D através de operações de extrusão.",
+    "url": "https://github.com/jasonsutter87/sketchcraft",
+    "website": "https://trysketchcraft.com/",
+    "icon": "fa-solid fa-pencil-ruler",
+    "tags": [
+      "3d",
+      "modelação",
+      "cad",
+      "extrusão",
+      "browser",
+      "opensource"
+    ]
+  },
+  {
+    "name": "SplatCraft",
+    "category": "Fotogrametria & Reconstrução 3D",
+    "description": "Estúdio open-source multiplataforma para Gaussian Splatting que permite importar fotografias e vídeos, alinhar câmaras, treinar modelos com pré-visualização em tempo real e exportar resultados.",
+    "url": "https://github.com/fabianfreund/SplatCraft",
+    "icon": "fa-solid fa-cloud",
+    "tags": [
+      "gaussian splatting",
+      "fotogrametria",
+      "3d",
+      "reconstrução",
+      "point cloud",
+      "nerf",
+      "visualização",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Chili3D",
+    "category": "CAD 3D",
+    "description": "Software CAD 3D open-source baseado no navegador, com modelação paramétrica, modelação direta e assistência por IA integrada.",
+    "url": "https://github.com/xiangechen/chili3d",
+    "website": "https://chili3d.com/",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "cad",
+      "3d",
+      "paramétrico",
+      "ia",
+      "browser",
+      "opencascade",
+      "webassembly",
+      "opensource"
+    ]
+  },
+  {
+    "name": "MLightCAD Studio",
+    "category": "CAD",
+    "description": "Editor e visualizador DWG/DXF offline desenvolvido com Tauri e Vue, com suporte para ficheiros locais, menus nativos e funcionamento multiplataforma.",
+    "url": "https://github.com/mlightcad/mlightcad-studio",
+    "website": "https://mlightcad.com/cad-viewer/cad-viewer/",
+    "icon": "fa-solid fa-compass-drafting",
+    "tags": [
+      "cad",
+      "dwg",
+      "dxf",
+      "2d",
+      "desktop",
+      "tauri",
+      "vue",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Picasso Suite",
+    "category": "Vídeo",
+    "description": "Editor de vídeo não linear open-source desenvolvido em Rust, com interface inspirada no DaVinci Resolve, suporte FFmpeg, exportação H.264/H.265 e importação de projetos .drp.",
+    "url": "https://github.com/fabox-os/Picasso-Suite",
+    "website": "https://fabox-os.github.io/Picasso-Suite/",
+    "icon": "fa-solid fa-film",
+    "tags": [
+      "vídeo",
+      "edição",
+      "rust",
+      "ffmpeg",
+      "davinci resolve",
+      "h264",
+      "h265",
+      "opensource"
+    ]
+  },
+  {
+    "name": "BIMROCKET",
+    "category": "BIM",
+    "description": "Plataforma open-source para gestão de projetos BIM, visualização, edição e análise de modelos IFC, com suporte para BCF e bases de dados.",
+    "url": "https://github.com/bimrocket/bimrocket",
+    "website": "https://bimrocket.org/en/",
+    "icon": "fa-solid fa-building-circle-check",
+    "tags": [
+      "bim",
+      "ifc",
+      "bcf",
+      "openbim",
+      "gestão de projetos",
+      "visualização",
+      "colaboração",
+      "opensource"
+    ]
+  },
+  {
+    "name": "liteAECO",
+    "category": "AEC",
+    "description": "Conjunto de ferramentas gratuitas para arquitetura, engenharia, construção e operações (AECO), executadas localmente no navegador sem registo ou dependência da cloud.",
+    "url": "https://github.com/ltorrecilla/liteaeco",
+    "website": "https://liteaeco.com/",
+    "icon": "fa-solid fa-screwdriver-wrench",
+    "tags": [
+      "aec",
+      "arquitetura",
+      "engenharia",
+      "construção",
+      "browser",
+      "offline",
+      "ifc",
+      "opensource"
+    ]
+  },
+  {
+    "name": "PlanTo3D",
+    "category": "ArchViz",
+    "description": "Conversor open-source de plantas 2D para modelos 3D interativos, permitindo gerar e visualizar espaços arquitetónicos diretamente no navegador.",
+    "url": "https://github.com/argaurshar/planto3d",
+    "website": "https://argaurshar.github.io/planto3d/",
+    "icon": "fa-solid fa-house-chimney-window",
+    "tags": [
+      "floorplan",
+      "3d",
+      "arquitetura",
+      "planta",
+      "threejs",
+      "web",
+      "visualização",
+      "opensource"
+    ]
+  },
+  {
+    "name": "OpenCalque",
+    "category": "CAD",
+    "description": "Editor arquitetónico 2D open-source com interface inspirada no Figma, CLI local e fluxos de trabalho otimizados para utilizadores e agentes de IA.",
+    "url": "https://github.com/laurent512/opencalque",
+    "website": "https://opencalque.com/",
+    "icon": "fa-solid fa-pencil-ruler",
+    "tags": [
+      "cad",
+      "2d",
+      "arquitetura",
+      "figma",
+      "ia",
+      "browser",
+      "editor",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Simpler",
+    "category": "Rendering",
+    "description": "Software gratuito de renderização fotorrealista concebido para simplificar a criação de imagens 3D de elevada qualidade através de uma interface intuitiva.",
+    "url": "https://github.com/lucarodolfi1970/Simpler",
+    "website": "https://www.rodluc.com/simpler/en/index.html",
+    "icon": "fa-solid fa-camera",
+    "tags": [
+      "render",
+      "3d",
+      "fotorrealismo",
+      "visualização",
+      "arquitetura",
+      "design",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Baukit",
+    "category": "Outros Softs",
+    "description": "Aplicação web para desenhar habitações, visualizar modelos em 3D e obter estimativas de custos de construção num único fluxo de trabalho.",
+    "website": "https://baukit.app/pt",
+    "icon": "fa-solid fa-house",
+    "tags": [
+      "arquitetura",
+      "3d",
+      "orçamentação",
+      "habitação",
+      "planeamento",
+      "construção",
+      "web"
+    ]
+  },
+  {
+    "name": "ArchLang",
+    "category": "Outros Softs",
+    "description": "Linguagem open-source para criar plantas arquitetónicas através de código. Permite gerar plantas cotadas em SVG, DXF e PDF a partir de descrições textuais e fluxos de IA.",
+    "url": "https://github.com/ChanMeng666/archlang",
+    "website": "https://archlang.uk/",
+    "icon": "fa-solid fa-ruler-combined",
+    "tags": [
+      "arquitetura",
+      "floorplan",
+      "cad",
+      "dxf",
+      "svg",
+      "pdf",
+      "ai",
+      "plan as code"
+    ]
+  },
+  {
+    "name": "OpenTakeoff",
+    "category": "Gestão de Obras",
+    "description": "Plataforma open-source para medições, estimativas e propostas de construção, com suporte para análise de desenhos e integração com agentes de IA através de MCP.",
+    "url": "https://github.com/kentucky-ai/opentakeoff",
+    "website": "https://kentucky-ai.com/",
+    "icon": "fa-solid fa-ruler-combined",
+    "tags": [
+      "takeoff",
+      "orçamentação",
+      "medições",
+      "construção",
+      "mcp",
+      "ia",
+      "estimativas",
+      "opensource"
+    ]
+  },
+  {
+    "name": "WandameJackson",
+    "category": "Outros Softs",
+    "description": "Editor e visualizador de espaços arquitetónicos em 3D, permitindo criar, configurar e explorar divisões e interiores através de uma interface interativa.",
+    "url": "https://github.com/praneettigga/WandameJackson",
+    "icon": "fa-solid fa-couch",
+    "tags": [
+      "arquitetura",
+      "3d",
+      "interiores",
+      "room editor",
+      "floorplan",
+      "visualização",
+      "web",
+      "opensource"
+    ]
+  },
+  {
+    "name": "PDF2Takeoff",
+    "category": "Gestão de Obras",
+    "description": "Ferramenta open-source para medições de construção diretamente no navegador a partir de PDFs, digitalizações e ficheiros DXF, com exportação para Excel e integração MCP.",
+    "url": "https://github.com/ajflow/pdf2takeoff",
+    "website": "https://pdf2takeoff.com/",
+    "icon": "fa-solid fa-ruler-combined",
+    "tags": [
+      "takeoff",
+      "medições",
+      "pdf",
+      "dxf",
+      "orçamentação",
+      "excel",
+      "mcp",
+      "construção"
+    ]
+  },
+  {
+    "name": "RedColumn",
+    "category": "Gestão de Obras",
+    "description": "Ferramenta open-source para anotação, revisão e marcação de PDFs no setor AEC, permitindo medições, comentários e fluxos de trabalho colaborativos.",
+    "url": "https://github.com/ColbyGallagher/redcolumn",
+    "website": "https://redcolumn-web.vercel.app/",
+    "icon": "fa-solid fa-file-pdf",
+    "tags": [
+      "aec",
+      "pdf",
+      "markup",
+      "revisão",
+      "anotações",
+      "construção",
+      "engenharia",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Rigby2D",
+    "category": "Animação",
+    "description": "Editor open-source de animação esquelética 2D para jogos e cinema, com AutoRig para PSDs em camadas, IK, física, lip-sync por áudio e exportação para múltiplos motores.",
+    "url": "https://github.com/jaisurya-dev-art/rigby2d",
+    "website": "https://rigby2d.com/",
+    "icon": "fa-solid fa-person-running",
+    "tags": [
+      "animação",
+      "2d",
+      "rigging",
+      "ik",
+      "lip-sync",
+      "godot",
+      "unity",
+      "gamedev"
+    ]
+  },
+  {
+    "name": "OpenConstructionDesign",
+    "category": "BIM",
+    "description": "Editor CAD/BIM open-source que permite a utilizadores e agentes de IA trabalhar sobre o mesmo modelo, com suporte para desktop, navegador, CLI, MCP, IFC e integração ERP.",
+    "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign",
+    "website": "https://openconstructiondesign.com/",
+    "icon": "fa-solid fa-building-circle-arrow-right",
+    "tags": [
+      "cad",
+      "bim",
+      "ifc",
+      "mcp",
+      "ia",
+      "erp",
+      "aec",
+      "opensource"
+    ]
+  },
+  {
+    "name": "Rodeo",
+    "category": "BIM",
+    "description": "Plataforma open-source de desenho e modelação 3D executada no navegador, com suporte para Vectorworks, DWG, Revit, Archicad, SketchUp, IFC e outros formatos.",
+    "url": "https://github.com/rodeobuild/rodeo",
+    "website": "https://rodeo.build/",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "cad",
+      "bim",
+      "3d",
+      "ifc",
+      "dwg",
+      "revit",
+      "vectorworks",
+      "browser"
+    ]
+  },
+  {
+    "name": "Layerling",
+    "category": "CAD",
+    "description": "Software CAD 3D simples e open-source para impressão 3D, permitindo criar modelos através de perfis, extrusões e operações geométricas diretamente no navegador.",
+    "url": "https://github.com/henmedia/layerling",
+    "website": "https://layerling.com/",
+    "icon": "fa-solid fa-cubes",
+    "tags": [
+      "cad",
+      "3d",
+      "impressão 3d",
+      "modelação",
+      "browser",
+      "maker",
+      "opensource"
+    ]
+  },
+  {
+    "name": "SOMA",
+    "category": "CAD 3D",
+    "description": "Aplicação desktop open-source para criar modelos 3D paramétricos com CadQuery, permitindo colaboração com agentes de IA e programação assistida.",
+    "url": "https://github.com/Kai-Jungsthoefel/SOMA",
+    "website": "https://somacad.app/",
+    "icon": "fa-solid fa-cube",
+    "tags": [
+      "cadquery",
+      "cad",
+      "3d",
+      "paramétrico",
+      "ia",
+      "python",
+      "modelação",
+      "opensource"
+    ]
+  },
+  {
+    "name": "ProcThreeTree",
+    "category": "3D",
+    "description": "Ferramenta open-source baseada em Three.js para geração procedural de árvores e vegetação 3D, com parâmetros ajustáveis e visualização em tempo real.",
+    "url": "https://github.com/SamG-Coder/ProcThreeTree",
+    "website": "https://samg-coder.github.io/ProcThreeTree/",
+    "icon": "fa-solid fa-tree",
+    "tags": [
+      "3d",
+      "árvores",
+      "vegetação",
+      "procedural",
+      "threejs",
+      "webgl",
+      "paisagismo",
+      "opensource"
+    ]
+  }
 ]
