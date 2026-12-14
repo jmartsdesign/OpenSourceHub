@@ -13,7 +13,9 @@ Este repositório está configurado para funcionar de forma estática com o **Gi
 - **Design Moderno e Responsivo:** Construído com Tailwind CSS, com suporte nativo para modo escuro (*Dark Mode*).
 - **Gestão Desacoplada (Baseada em JSON):** Adicione ou edite programas sem tocar numa única linha de HTML.
 - **Categorização Automática:** Organiza dinamicamente as ferramentas por categorias (ex: CAD, 3D, Design, Ilustração, etc.).
-- **Pesquisa Instantânea & Filtros:** Permite procurar ferramentas por nome, descrição, tags ou categorias em tempo real.
+- **Pesquisa Instantânea & Filtros Avançados:** Procure por nome, descrição, tags, categorias, licenças, plataformas ou alternativas a softwares pagos em tempo real.
+- **Badges de Metadados:** Cards mostram licença open-source, plataformas suportadas e softwares proprietários que substituem.
+- **URLs Partilháveis:** Os filtros ativos refletem-se na URL (ex: `?cat=BIM&lic=MIT&alt=Revit`), facilitando partilha de pesquisas específicas.
 - **Leve e Rápido:** Sem dependências pesadas de frameworks, totalmente estático.
 
 ---
@@ -44,7 +46,11 @@ Adicionar novas ferramentas ao seu diretório é muito simples. Siga estes passo
   "url": "https://github.com/exemplo/repositorio",
   "website": "https://exemplo.org",
   "icon": "fa-solid fa-cube",
-  "tags": ["3d", "modelagem", "gratuito"]
+  "tags": ["3d", "modelagem", "gratuito"],
+  "alternatives_to": "AutoCAD, SolidWorks",
+  "license": "GPL-3.0",
+  "language": "C++/Python",
+  "platforms": ["Windows", "macOS", "Linux"]
 }
 ```
 
@@ -55,6 +61,10 @@ Adicionar novas ferramentas ao seu diretório é muito simples. Siga estes passo
 * **`website`**: O site oficial do projeto.
 * **`icon`**: Uma classe de ícone do [FontAwesome 6](https://fontawesome.com/search?o=r&m=free).
 * **`tags`**: Palavras-chave úteis para pesquisa rápida.
+* **`alternatives_to`** *(opcional)*: Softwares proprietários que esta ferramenta substitui (ex: `"AutoCAD, SolidWorks"`). Cria um filtro "Alternativa a" no site.
+* **`license`** *(opcional)*: Licença open-source (ex: `MIT`, `GPL-3.0`, `Apache-2.0`). Aparece como badge no card e permite filtrar por licença.
+* **`language`** *(opcional)*: Linguagem de programação principal.
+* **`platforms`** *(opcional)*: Plataformas suportadas — `Windows`, `macOS`, `Linux`, `Web`, `Android`, `iOS`. Aparecem como ícones no card e permitem filtrar.
 
 4. Clique em **Commit changes** para guardar. As alterações refletem-se no site em menos de um minuto!
 
