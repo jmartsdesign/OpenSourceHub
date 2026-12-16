@@ -1876,5 +1876,14 @@
       "paisagismo",
       "opensource"
     ]
+  },
+    {
+    "name": "DreamBIM",
+    "category": "BIM",
+    "description": "Aplicação BIM para computador que permite abrir, compor, modelar, classificar, orçamentar e planear modelos IFCx, incluindo conversão de ficheiros IFC.",
+    "url": "https://github.com/MauryMoreno/DreamBIM",
+    "website": "https://dreambim.maudigitalconstructor.com/",
+    "icon": "fa-solid fa-building",
+    "tags": ["bim", "ifcx", "ifc", "modelação", "construção", "orçamentação", "planeamento", "opensource"]
   }
 ]
