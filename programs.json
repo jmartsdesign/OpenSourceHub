@@ -1885,5 +1885,23 @@
     "website": "https://dreambim.maudigitalconstructor.com/",
     "icon": "fa-solid fa-building",
     "tags": ["bim", "ifcx", "ifc", "modelação", "construção", "orçamentação", "planeamento", "opensource"]
-  }
+  },
+{
+  "name": "Materializr",
+  "category": "CAD",
+  "description": "Software CAD 3D paramétrico open-source para modelação de sólidos, esboços com restrições, extrusões, roscas e gravação de texto e SVG, com exportação STEP e STL.",
+  "url": "https://github.com/materializr-cad/materializr",
+  "website": "https://materializr.com/",
+  "icon": "fa-solid fa-cubes",
+  "tags": ["cad", "3d", "paramétrico", "opencascade", "impressão 3d", "step", "stl", "opensource"]
+},
+{
+  "name": "OpenECraft",
+  "category": "CAD",
+  "description": "Software CAE elétrico open-source desenvolvido em Rust para criação de esquemas elétricos, relatórios técnicos, simulação de circuitos e modelação 3D de quadros elétricos, disponível para desktop e navegador.",
+  "url": "https://github.com/nilres/OpenECraft",
+  "website": "https://openecraft.org/",
+  "icon": "fa-solid fa-bolt",
+  "tags": ["cae", "elétrico", "esquemas", "quadros elétricos", "3d", "rust", "automação", "mcp", "opensource"]
+}
 ]
