@@ -1903,5 +1903,23 @@
   "website": "https://openecraft.org/",
   "icon": "fa-solid fa-bolt",
   "tags": ["cae", "elétrico", "esquemas", "quadros elétricos", "3d", "rust", "automação", "mcp", "opensource"]
+},
+{
+  "name": "Natron",
+  "category": "Motion Design",
+  "description": "Software open-source de composição de vídeo e efeitos visuais (VFX), baseado em nós, com suporte para rotoscopia, tracking, animação, plugins OpenFX e processamento profissional de imagem.",
+  "url": "https://github.com/NatronGitHub/Natron",
+  "website": "https://natrongithub.github.io/",
+  "icon": "fa-solid fa-film",
+  "tags": ["vfx", "composição", "vídeo", "animação", "motion graphics", "openfx", "rotoscopia", "tracking", "opensource"]
+},
+{
+  "name": "Blenda4D",
+  "category": "Motion Design",
+  "description": "Extensão open-source para Blender que disponibiliza uma interface dedicada ao motion design, com ferramentas de modelação, animação e criação procedural.",
+  "url": "https://github.com/recon007jf/Blenda4D",
+  "website": "https://blenda4d.com/",
+  "icon": "fa-solid fa-cubes",
+  "tags": ["blender", "motion design", "3d", "animação", "modelação", "procedural", "addons", "opensource"]
 }
 ]
