@@ -1921,5 +1921,13 @@
   "website": "https://blenda4d.com/",
   "icon": "fa-solid fa-cubes",
   "tags": ["blender", "motion design", "3d", "animação", "modelação", "procedural", "addons", "opensource"]
+},
+{
+  "name": "ArchBIM",
+  "category": "BIM",
+  "description": "Software livre de modelação BIM e 3D para arquitetura e construção civil, disponível em português para Windows, baseado no IngeTrazo.",
+  "url": "https://github.com/maercioviana/ArchBIM",
+  "icon": "fa-solid fa-building",
+  "tags": ["bim", "cad", "3d", "arquitetura", "construção", "ingetrazo", "windows", "opensource"]
 }
 ]
