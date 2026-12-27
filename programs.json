@@ -1929,5 +1929,14 @@
   "url": "https://github.com/maercioviana/ArchBIM",
   "icon": "fa-solid fa-building",
   "tags": ["bim", "cad", "3d", "arquitetura", "construção", "ingetrazo", "windows", "opensource"]
+},
+,
+{
+  "name": "Rust3D",
+  "category": "3D",
+  "description": "Suite criativa open-source desenvolvida em Rust para modelação e escultura 3D, animação, materiais, renderização por path tracing, composição, edição de vídeo e desenho 2D, com automação através de Python, CLI e agentes de IA via MCP.",
+  "url": "https://github.com/eedali/Rust3D",
+  "icon": "fa-solid fa-cubes",
+  "tags": ["3d", "modelação", "escultura", "animação", "renderização", "path tracing", "vídeo", "rust", "python", "mcp", "ia", "opensource"]
 }
 ]
