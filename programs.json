@@ -1964,5 +1964,14 @@
   "website": "https://colmap.github.io/",
   "icon": "fa-solid fa-camera",
   "tags": ["fotogrametria", "3d", "sfm", "mvs", "reconstrução 3d", "nuvem de pontos", "python", "cuda", "opensource"]
+},
+{
+  "name": "OpenSfM",
+  "category": "Fotogrametria & Reconstrução 3D",
+  "description": "Biblioteca open-source de fotogrametria que utiliza Structure-from-Motion (SfM) para reconstrução 3D, geração de nuvens de pontos, malhas, ortofotos e modelos digitais de superfície georreferenciados.",
+  "url": "https://github.com/OpenSfM/OpenSfM",
+  "website": "https://opensfm.org/",
+  "icon": "fa-solid fa-camera-retro",
+  "tags": ["fotogrametria", "3d", "sfm", "reconstrução 3d", "drones", "gis", "ortofotos", "georreferenciação", "python", "opensource"]
 }
 ]
