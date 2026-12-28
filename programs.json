@@ -1937,5 +1937,32 @@
   "url": "https://github.com/eedali/Rust3D",
   "icon": "fa-solid fa-cubes",
   "tags": ["3d", "modelação", "escultura", "animação", "renderização", "path tracing", "vídeo", "rust", "python", "mcp", "ia", "opensource"]
+},
+{
+  "name": "TeleSculptor",
+  "category": "Fotogrametria & Reconstrução 3D",
+  "description": "Software open-source de fotogrametria aérea desenvolvido pela Kitware, que transforma imagens e vídeos captados por drones em modelos 3D georreferenciados, utilizando técnicas Structure-from-Motion e Multi-View Stereo.",
+  "url": "https://github.com/Kitware/TeleSculptor",
+  "website": "https://telesculptor.org/",
+  "icon": "fa-solid fa-mountain-sun",
+  "tags": ["fotogrametria", "3d", "drones", "sfm", "mvs", "georreferenciação", "reconstrução 3d", "topografia", "opensource"]
+},
+{
+  "name": "Regard3D",
+  "category": "Fotogrametria & Reconstrução 3D",
+  "description": "Software gratuito e open-source de fotogrametria que utiliza técnicas Structure-from-Motion (SfM) para reconstruir modelos 3D a partir de fotografias captadas de diferentes ângulos.",
+  "url": "https://sourceforge.net/projects/regard3d/files/",
+  "website": "https://www.regard3d.org/",
+  "icon": "fa-solid fa-camera-retro",
+  "tags": ["fotogrametria", "3d", "sfm", "reconstrução 3d", "fotografia", "modelação", "opensource"]
+},
+{
+  "name": "COLMAP",
+  "category": "Fotogrametria & Reconstrução 3D",
+  "description": "Software open-source de fotogrametria e reconstrução 3D a partir de fotografias, utilizando Structure-from-Motion (SfM) e Multi-View Stereo (MVS), com interface gráfica, linha de comandos e integração Python.",
+  "url": "https://github.com/colmap/colmap",
+  "website": "https://colmap.github.io/",
+  "icon": "fa-solid fa-camera",
+  "tags": ["fotogrametria", "3d", "sfm", "mvs", "reconstrução 3d", "nuvem de pontos", "python", "cuda", "opensource"]
 }
 ]
