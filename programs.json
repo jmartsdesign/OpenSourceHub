@@ -1973,5 +1973,13 @@
   "website": "https://opensfm.org/",
   "icon": "fa-solid fa-camera-retro",
   "tags": ["fotogrametria", "3d", "sfm", "reconstrução 3d", "drones", "gis", "ortofotos", "georreferenciação", "python", "opensource"]
+},
+{
+  "name": "Hyvector",
+  "category": "Design Vetorial",
+  "description": "Editor vetorial gratuito baseado no navegador para criação e edição de gráficos SVG, com operações booleanas, edição de nós, tipografia avançada, efeitos vetoriais e processamento local sem carregar ficheiros para servidores.",
+  "website": "https://hyvector.com/",
+  "icon": "fa-solid fa-bezier-curve",
+  "tags": ["svg", "vetorial", "design gráfico", "ilustração", "tipografia", "browser", "privacidade", "editor"]
 }
 ]
