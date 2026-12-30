@@ -1981,5 +1981,32 @@
   "website": "https://hyvector.com/",
   "icon": "fa-solid fa-bezier-curve",
   "tags": ["svg", "vetorial", "design gráfico", "ilustração", "tipografia", "browser", "privacidade", "editor"]
+},
+{
+  "name": "FreeShape",
+  "category": "CAD 3D",
+  "description": "Software CAD 3D paramétrico open-source inspirado no Onshape, com modelação de peças, montagens, desenhos técnicos, planificação de chapa metálica e simulação estrutural e térmica. Baseado em OpenCascade, funciona offline.",
+  "url": "https://github.com/richiewillmott/FreeShape",
+  "website": "https://freeshape.github.io/",
+  "icon": "fa-solid fa-cubes",
+  "tags": ["cad", "3d", "paramétrico", "opencascade", "onshape", "montagens", "desenho técnico", "dxf", "step", "chapa metálica", "simulação", "opensource"]
+},
+{
+  "name": "PureCutCNC",
+  "category": "CAM",
+  "description": "Software CAD/CAM open-source para desenho 2D, maquinação CNC 2.5D e 3D, criação de percursos de ferramentas, simulação de operações e exportação de G-Code, com suporte para DXF, SVG, STL, OBJ e STEP.",
+  "url": "https://github.com/PureCutCNC/purecutcnc",
+  "website": "https://purecutcnc.github.io/",
+  "icon": "fa-solid fa-gears",
+  "tags": ["cad", "cam", "cnc", "2.5d", "3d", "gcode", "dxf", "svg", "step", "stl", "fresagem", "simulação", "opensource"]
+},
+{
+  "name": "NASSCAD",
+  "category": "CAD 3D",
+  "description": "Software CAD 3D paramétrico open-source para navegador e Windows, com modelação de sólidos, esboços 2D, operações booleanas, importação e exportação STEP e IFC, integração OpenSCAD e processamento local através de WebAssembly e MEDUSA.",
+  "url": "https://github.com/Nx-Nass/NassCAD",
+  "website": "https://www.nasscad.com/",
+  "icon": "fa-solid fa-cubes",
+  "tags": ["cad", "3d", "paramétrico", "bim", "ifc", "step", "openscad", "webassembly", "medusa", "modelação", "opensource"]
 }
 ]
