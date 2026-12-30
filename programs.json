@@ -2008,5 +2008,23 @@
   "website": "https://www.nasscad.com/",
   "icon": "fa-solid fa-cubes",
   "tags": ["cad", "3d", "paramétrico", "bim", "ifc", "step", "openscad", "webassembly", "medusa", "modelação", "opensource"]
+},
+{
+  "name": "MellowCAD",
+  "category": "CAD",
+  "description": "Software CAD open-source baseado no navegador, inspirado no AutoCAD, com comandos, atalhos e sequência de instruções semelhantes. Desenvolvido em TypeScript e React para desenho técnico 2D, com funcionalidades 3D ainda parciais.",
+  "url": "https://github.com/ovelilla/mellowcad",
+  "website": "https://mellowcad.com/",
+  "icon": "fa-solid fa-drafting-compass",
+  "tags": ["cad", "2d", "3d", "autocad", "desenho técnico", "typescript", "react", "browser", "opensource"]
+},
+{
+  "name": "ScanRuler",
+  "category": "Metrologia 3D",
+  "description": "Software open-source para medição, inspeção dimensional e engenharia inversa de digitalizações 3D. Permite comparar modelos CAD com malhas, analisar desvios, medir espessuras e reconstruir sólidos STEP diretamente no navegador.",
+  "url": "https://github.com/CNCKitchen/ScanRuler",
+  "website": "https://scanruler.com/",
+  "icon": "fa-solid fa-ruler-combined",
+  "tags": ["3d", "metrologia", "engenharia inversa", "digitalização 3d", "cad", "step", "stl", "inspeção", "mcp", "opensource"]
 }
 ]
