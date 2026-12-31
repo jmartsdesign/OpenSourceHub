@@ -2053,5 +2053,14 @@
   "website": "https://geografia.lat/geocad/",
   "icon": "fa-solid fa-mountain-sun",
   "tags": ["cad", "engenharia civil", "topografia", "gis", "qgis", "terraplenagem", "dxf", "dwg", "rust", "webassembly", "opensource"]
+},
+{
+  "name": "ArchSuite",
+  "category": "CAD/BIM",
+  "description": "Conjunto de aplicações desktop gratuitas e open-source para arquitetura e engenharia, incluindo Arch3D, Arch2D, ArchTrack e ArchEstimates, com um marketplace opcional de plugins.",
+  "url": "https://github.com/Archsuite",
+  "website": "https://getarchsuite.com/",
+  "icon": "fa-solid fa-building",
+  "tags": ["cad", "bim", "arquitetura", "engenharia", "3d", "2d", "gestão de projetos", "orçamentação", "plugins", "opensource"]
 }
 ]
