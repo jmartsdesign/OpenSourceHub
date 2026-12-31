@@ -2026,5 +2026,32 @@
   "website": "https://scanruler.com/",
   "icon": "fa-solid fa-ruler-combined",
   "tags": ["3d", "metrologia", "engenharia inversa", "digitalização 3d", "cad", "step", "stl", "inspeção", "mcp", "opensource"]
+},
+{
+  "name": "SpatioCAD",
+  "category": "Outros Softs",
+  "description": "Plataforma CAD 2D/3D gratuita para arquitetura de interiores, com desenho de plantas, modelação 3D, materiais PBR, renderização e assistência por IA. Suporta DWG/DXF, normas de 195 países e integração MCP.",
+  "url": "https://spatiocad.com/",
+  "website": "https://spatiocad.com/pt",
+  "icon": "fa-solid fa-house",
+  "tags": ["cad", "2d", "3d", "arquitetura", "interiores", "dwg", "dxf", "renderização", "pbr", "ia", "mcp"]
+},
+{
+  "name": "Operandi",
+  "category": "3D",
+  "description": "Software open-source de modelação poligonal 3D desenvolvido em Rust, inspirado no fluxo de trabalho do Modo, com interface egui, visualização wgpu e renderização fisicamente baseada através do Cycles.",
+  "url": "https://github.com/operandi3d/operandi",
+  "website": "https://operandi3d.org/",
+  "icon": "fa-solid fa-cubes",
+  "tags": ["3d", "modelação", "poligonal", "rust", "cycles", "renderização", "modo", "egui", "wgpu", "opensource"]
+},
+{
+  "name": "GeoCAD Civil",
+  "category": "SIG",
+  "description": "Software CAD open-source para engenharia civil e topografia, com desenho 2D, modelação de terrenos, curvas de nível, projetos viários, redes de drenagem e cálculo de volumes de terraplenagem. Funciona no navegador e integra-se com QGIS.",
+  "url": "https://github.com/sandrolaudares/geocad-civil",
+  "website": "https://geografia.lat/geocad/",
+  "icon": "fa-solid fa-mountain-sun",
+  "tags": ["cad", "engenharia civil", "topografia", "gis", "qgis", "terraplenagem", "dxf", "dwg", "rust", "webassembly", "opensource"]
 }
 ]
